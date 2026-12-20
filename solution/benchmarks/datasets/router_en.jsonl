@@ -1,0 +1,33 @@
+{"q": "How many days of leave do I get when I move house?", "route": "docs"}
+{"q": "What is the meal allowance ceiling in Lyon?", "route": "docs"}
+{"q": "Can I install personal software on my work laptop?", "route": "docs"}
+{"q": "Am I allowed to plug a personal USB stick into my work computer?", "route": "docs"}
+{"q": "What is the minimum length of a password?", "route": "docs"}
+{"q": "Is it allowed to paste a confidential report into an AI assistant to summarise it?", "route": "docs"}
+{"q": "How much does the family health insurance plan cost per month?", "route": "docs"}
+{"q": "Who chairs the Ethics and AI committee?", "route": "docs"}
+{"q": "What is the salary range for grade G4?", "route": "docs"}
+{"q": "How long is the probation period for an executive?", "route": "docs"}
+{"q": "How many days per year can I work remotely from abroad?", "route": "docs"}
+{"q": "What is the daily telework allowance?", "route": "docs"}
+{"q": "Who should I contact for an IT problem on my first day?", "route": "docs"}
+{"q": "Is my salary maintained during sick leave?", "route": "docs"}
+{"q": "What was decided in the 2027 salary negotiations?", "route": "docs"}
+{"q": "Am I entitled to extra seniority leave days this year?", "route": "hybrid"}
+{"q": "How many remote days per week am I allowed?", "route": "hybrid"}
+{"q": "How much is it?", "route": "clarify"}
+{"q": "What about him?", "route": "clarify"}
+{"q": "What is the deadline?", "route": "clarify"}
+{"q": "How many employees work in Paris?", "route": "sql"}
+{"q": "What is my remaining paid leave balance?", "route": "sql"}
+{"q": "List the trainings I have attended.", "route": "sql"}
+{"q": "Can I put customer health data into ChatGPT?", "route": "docs"}
+{"q": "Can I use ChatGPT for my work?", "route": "docs"}
+{"q": "Can I use Dropbox to share work files?", "route": "docs"}
+{"q": "Is Copilot allowed for writing code?", "route": "docs"}
+{"q": "May I use Google Translate for internal documents?", "route": "docs"}
+{"q": "Can I upload payslips to Google Drive?", "route": "docs"}
+{"q": "Can I store customer data in a personal cloud account?", "route": "docs"}
+{"q": "Is it OK to use WhatsApp with clients?", "route": "docs"}
+{"q": "Puis-je utiliser ChatGPT pour mon travail ?", "route": "docs"}
+{"q": "Puis-je mettre des fichiers clients sur Dropbox ?", "route": "docs"}
