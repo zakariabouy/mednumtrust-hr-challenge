@@ -1,0 +1,9 @@
+Grade,Statut,Minimum annuel brut (€),Maximum annuel brut (€),Bonus cible (% du fixe)
+G1,Non-cadre,22 000,28 000,0
+G2,Non-cadre,26 000,34 000,0
+G3,Non-cadre,32 000,42 000,0
+G4,Non-cadre,38 000,52 000,5
+G5,Cadre,46 000,64 000,8
+G6,Cadre,58 000,80 000,10
+G7,Cadre,74 000,102 000,15
+G8,Cadre,95 000,160 000,20

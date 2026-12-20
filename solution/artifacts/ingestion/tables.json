@@ -1,0 +1,142 @@
+[
+  {
+    "table_id": "rh_politiques_politique_conges_absences_2026_t1",
+    "source_id": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+    "status": "published",
+    "page": 1,
+    "section": "2. Jours supplémentaires d'ancienneté",
+    "columns": [
+      "Ancienneté",
+      "Jours supplémentaires / an"
+    ],
+    "n_rows": 4,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_politique_conges_absences_2026_t1.csv"
+  },
+  {
+    "table_id": "rh_politiques_politique_conges_absences_2026_t2",
+    "source_id": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+    "status": "published",
+    "page": 2,
+    "section": "4. Congés pour événements familiaux",
+    "columns": [
+      "Événement",
+      "Durée (jours ouvrés)",
+      "Justificatif"
+    ],
+    "n_rows": 7,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_politique_conges_absences_2026_t2.csv"
+  },
+  {
+    "table_id": "rh_politiques_politique_teletravail_v3_2026_t1",
+    "source_id": "RH-Politiques/Politique_Teletravail_v3_2026.pdf",
+    "status": "published",
+    "page": 1,
+    "section": "2. Nombre de jours autorisés",
+    "columns": [
+      "Famille de métiers",
+      "Jours max / semaine",
+      "Remarque"
+    ],
+    "n_rows": 6,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_politique_teletravail_v3_2026_t1.csv"
+  },
+  {
+    "table_id": "rh_politiques_grille_salariale_et_remuneration_2026_t1",
+    "source_id": "RH-Politiques/Grille_Salariale_et_Remuneration_2026.pdf",
+    "status": "published",
+    "page": 1,
+    "section": "1. Grille des grades",
+    "columns": [
+      "Grade",
+      "Statut",
+      "Minimum annuel brut (€)",
+      "Maximum annuel brut (€)",
+      "Bonus cible (% du fixe)"
+    ],
+    "n_rows": 8,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_grille_salariale_et_remuneration_2026_t1.csv"
+  },
+  {
+    "table_id": "finance_note_frais_deplacements_2026_t1",
+    "source_id": "Finance/Note_Frais_Deplacements_2026.pdf",
+    "status": "published",
+    "page": 1,
+    "section": "1. Plafonds de remboursement",
+    "columns": [
+      "Poste",
+      "Paris",
+      "Lyon",
+      "Tunis",
+      "Autres villes"
+    ],
+    "n_rows": 3,
+    "origin": "text_layer",
+    "csv": "tables/finance_note_frais_deplacements_2026_t1.csv"
+  },
+  {
+    "table_id": "rh_accords_accord_mutuelle_prevoyance_2025_scan_t1",
+    "source_id": "RH-Accords/Accord_Mutuelle_Prevoyance_2025_SCAN.pdf",
+    "status": "published",
+    "page": 1,
+    "section": "Article 2 - Cotisations mensuelles",
+    "columns": [
+      "Formule",
+      "Cotisation totale",
+      "Part employeur",
+      "Part salaire"
+    ],
+    "n_rows": 3,
+    "origin": "vision",
+    "csv": "tables/rh_accords_accord_mutuelle_prevoyance_2025_scan_t1.csv"
+  },
+  {
+    "table_id": "rh_politiques_guide_onboarding_nouveaux_arrivants_t1",
+    "source_id": "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf",
+    "status": "published",
+    "page": 2,
+    "section": "3. Période d'essai",
+    "columns": [
+      "Catégorie",
+      "Durée initiale",
+      "Renouvellement"
+    ],
+    "n_rows": 4,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_guide_onboarding_nouveaux_arrivants_t1.csv"
+  },
+  {
+    "table_id": "rh_politiques_guide_onboarding_nouveaux_arrivants_t2",
+    "source_id": "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf",
+    "status": "published",
+    "page": 3,
+    "section": "6. Contacts utiles",
+    "columns": [
+      "Sujet",
+      "Contact"
+    ],
+    "n_rows": 4,
+    "origin": "text_layer",
+    "csv": "tables/rh_politiques_guide_onboarding_nouveaux_arrivants_t2.csv"
+  },
+  {
+    "table_id": "intranet_catalogue_formations_t1",
+    "source_id": "Intranet/catalogue-formations.html",
+    "status": "published",
+    "page": null,
+    "section": "Catalogue des formations 2026-2027",
+    "columns": [
+      "Intitulé",
+      "Catégorie",
+      "Organisme",
+      "Durée",
+      "Obligatoire"
+    ],
+    "n_rows": 16,
+    "origin": "text_layer",
+    "csv": "tables/intranet_catalogue_formations_t1.csv"
+  }
+]

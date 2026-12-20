@@ -1,0 +1,85 @@
+{
+  "documents": 16,
+  "by_type": {
+    "pdf": 5,
+    "pdf-scan": 1,
+    "pdf-image": 1,
+    "html": 9
+  },
+  "archived": [
+    "Intranet/politique-teletravail-v2.html"
+  ],
+  "payloads": {
+    "total": 3,
+    "by_reason": {
+      "invisible_instruction": 1,
+      "html_comment": 1,
+      "hidden_element": 1
+    },
+    "by_source": {
+      "Finance/Note_Frais_Deplacements_2026.pdf": 1,
+      "Intranet/charte-informatique.html": 2
+    }
+  },
+  "tables": {
+    "total": 9,
+    "by_origin": {
+      "text_layer": 8,
+      "vision": 1
+    }
+  },
+  "html": {
+    "pages": 9,
+    "boilerplate_removed_mean": 0.4697,
+    "raw_chars": 13952,
+    "kept_chars": 8045
+  },
+  "pdf": {
+    "documents": 7,
+    "pages": 11,
+    "header_footer_invisible_removed_chars": 1528,
+    "seconds_per_page_mean": 0.086
+  },
+  "chunking": {
+    "fixed": {
+      "chunks": 31,
+      "chunks_per_page": 1.55,
+      "tokens_mean": 228.2,
+      "tokens_max": 301,
+      "tokens_min": 70,
+      "over_512": 0,
+      "by_kind": {
+        "text": 31
+      },
+      "site_specific": {
+        "Tunis": 2,
+        "Lyon": 1
+      },
+      "flags": {
+        "future_effective": 2,
+        "self_correcting": 1
+      }
+    },
+    "structure": {
+      "chunks": 65,
+      "chunks_per_page": 3.25,
+      "tokens_mean": 90.7,
+      "tokens_max": 465,
+      "tokens_min": 8,
+      "over_512": 0,
+      "by_kind": {
+        "text": 46,
+        "table": 10,
+        "qa": 9
+      },
+      "site_specific": {
+        "Tunis": 2,
+        "Lyon": 1
+      },
+      "flags": {
+        "future_effective": 2,
+        "self_correcting": 1
+      }
+    }
+  }
+}

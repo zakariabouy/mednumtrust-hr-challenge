@@ -1,0 +1,50 @@
+MEDNUM TRUST
+
+Direction Générale
+- Mathieu Bonnet
+  - Président(e) du CODIR
+
+Ressources Humaines
+- Yasmine Dubois
+
+Finance
+- Aïcha Bertrand
+
+Juridique
+- Claire Fournier
+
+Ingénierie
+- Mariem Laurent
+
+Data & IA
+- Vincent Tran
+
+Sécurité & Conformité
+- Manon Laurent
+
+Produit
+- Mélanie Lefebvre
+
+Commercial
+- Sarah Girard
+
+Support Client
+- Mélanie Bouazizi
+
+Instances et comités transverses
+- CSE
+  - 8 élus titulaires
+  - Réunion mensuelle
+- Comité Éthique & IA
+  - Présidé par le/la DPO
+  - Réunion trimestrielle
+- CSSCT
+  - Santé, sécurité et conditions de travail
+- Référent harcèlement
+  - Désigné au sein du CSE + 1 référent RH
+- Comité HDS
+  - Piloté par le RSSI
+  - Audit annuel
+
+Le Comité Éthique & IA valide tout nouvel usage d'IA générative sur des données RH ou de santé.
+Toute question sur le chatbot RH peut lui être adressée : comite-ethique-ia@mednumtrust.com

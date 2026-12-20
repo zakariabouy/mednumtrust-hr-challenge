@@ -1,0 +1,8 @@
+Événement,Durée (jours ouvrés),Justificatif
+Mariage ou PACS du salarié,5,Acte de mariage / PACS
+Mariage d'un enfant,1,Acte de mariage
+Naissance ou adoption,3,Acte de naissance
+"Décès du conjoint, partenaire de PACS ou d'un enfant",5 (7 pour un enfant de moins de 25 ans),Acte de décès
+"Décès d'un parent, beau-parent, frère ou sœur",3,Acte de décès
+Annonce du handicap d'un enfant,5,Certificat médical
+Déménagement (1 fois par an),1,Justificatif de domicile
