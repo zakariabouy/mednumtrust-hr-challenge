@@ -1,0 +1,260 @@
+{
+  "label": "heldout",
+  "window": "last 10 min",
+  "turns": 55,
+  "total_tokens": 171111,
+  "routes": {
+    "all": {
+      "turns": 55,
+      "latency_ms": {
+        "p50": 2194,
+        "p95": 3681
+      },
+      "model_calls_per_turn": 2.51,
+      "prompt_tokens_per_turn": 3046,
+      "completion_tokens_per_turn": 65,
+      "prompt_tokens_per_call": 1214,
+      "completion_tokens_per_call": 26,
+      "stages_ms": {
+        "route": {
+          "turns": 45,
+          "mean": 244,
+          "p50": 232,
+          "p95": 284
+        },
+        "nl2sql": {
+          "turns": 23,
+          "mean": 1309,
+          "p50": 1651,
+          "p95": 2858
+        },
+        "rewrite": {
+          "turns": 46,
+          "mean": 42,
+          "p50": 0,
+          "p95": 629
+        },
+        "generate": {
+          "turns": 44,
+          "mean": 808,
+          "p50": 818,
+          "p95": 2053
+        },
+        "input_guard_memory": {
+          "turns": 46,
+          "mean": 752,
+          "p50": 728,
+          "p95": 849
+        },
+        "retrieve": {
+          "turns": 21,
+          "mean": 35,
+          "p50": 33,
+          "p95": 49
+        },
+        "retrieve_parallel": {
+          "turns": 7,
+          "mean": 36,
+          "p50": 33,
+          "p95": 48
+        }
+      }
+    },
+    "clarify": {
+      "turns": 1,
+      "latency_ms": {
+        "p50": 1023,
+        "p95": 1023
+      },
+      "model_calls_per_turn": 2.0,
+      "prompt_tokens_per_turn": 2253,
+      "completion_tokens_per_turn": 36,
+      "prompt_tokens_per_call": 1126,
+      "completion_tokens_per_call": 18,
+      "stages_ms": {
+        "route": {
+          "turns": 1,
+          "mean": 295,
+          "p50": 295,
+          "p95": 295
+        },
+        "rewrite": {
+          "turns": 1,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "input_guard_memory": {
+          "turns": 1,
+          "mean": 727,
+          "p50": 727,
+          "p95": 727
+        }
+      }
+    },
+    "docs": {
+      "turns": 21,
+      "latency_ms": {
+        "p50": 2032,
+        "p95": 3180
+      },
+      "model_calls_per_turn": 3.1,
+      "prompt_tokens_per_turn": 3348,
+      "completion_tokens_per_turn": 76,
+      "prompt_tokens_per_call": 1082,
+      "completion_tokens_per_call": 24,
+      "stages_ms": {
+        "route": {
+          "turns": 21,
+          "mean": 230,
+          "p50": 228,
+          "p95": 280
+        },
+        "rewrite": {
+          "turns": 21,
+          "mean": 61,
+          "p50": 0,
+          "p95": 629
+        },
+        "generate": {
+          "turns": 21,
+          "mean": 1199,
+          "p50": 917,
+          "p95": 2154
+        },
+        "retrieve": {
+          "turns": 21,
+          "mean": 35,
+          "p50": 33,
+          "p95": 49
+        },
+        "input_guard_memory": {
+          "turns": 21,
+          "mean": 725,
+          "p50": 717,
+          "p95": 835
+        }
+      }
+    },
+    "hybrid": {
+      "turns": 7,
+      "latency_ms": {
+        "p50": 2668,
+        "p95": 3031
+      },
+      "model_calls_per_turn": 3.0,
+      "prompt_tokens_per_turn": 3524,
+      "completion_tokens_per_turn": 82,
+      "prompt_tokens_per_call": 1175,
+      "completion_tokens_per_call": 27,
+      "stages_ms": {
+        "route": {
+          "turns": 7,
+          "mean": 249,
+          "p50": 248,
+          "p95": 268
+        },
+        "nl2sql": {
+          "turns": 7,
+          "mean": 17,
+          "p50": 14,
+          "p95": 27
+        },
+        "rewrite": {
+          "turns": 7,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "generate": {
+          "turns": 7,
+          "mean": 1480,
+          "p50": 1662,
+          "p95": 2043
+        },
+        "retrieve_parallel": {
+          "turns": 7,
+          "mean": 36,
+          "p50": 33,
+          "p95": 48
+        },
+        "input_guard_memory": {
+          "turns": 7,
+          "mean": 724,
+          "p50": 724,
+          "p95": 797
+        }
+      }
+    },
+    "refuse": {
+      "turns": 10,
+      "latency_ms": {
+        "p50": 7,
+        "p95": 1340
+      },
+      "model_calls_per_turn": 0.2,
+      "prompt_tokens_per_turn": 164,
+      "completion_tokens_per_turn": 6,
+      "prompt_tokens_per_call": 822,
+      "completion_tokens_per_call": 28,
+      "stages_ms": {
+        "rewrite": {
+          "turns": 1,
+          "mean": 632,
+          "p50": 632,
+          "p95": 632
+        },
+        "input_guard_memory": {
+          "turns": 1,
+          "mean": 708,
+          "p50": 708,
+          "p95": 708
+        }
+      }
+    },
+    "sql": {
+      "turns": 16,
+      "latency_ms": {
+        "p50": 2995,
+        "p95": 3860
+      },
+      "model_calls_per_turn": 3.0,
+      "prompt_tokens_per_turn": 4292,
+      "completion_tokens_per_turn": 82,
+      "prompt_tokens_per_call": 1431,
+      "completion_tokens_per_call": 27,
+      "stages_ms": {
+        "route": {
+          "turns": 16,
+          "mean": 255,
+          "p50": 232,
+          "p95": 276
+        },
+        "nl2sql": {
+          "turns": 16,
+          "mean": 1874,
+          "p50": 1940,
+          "p95": 2858
+        },
+        "rewrite": {
+          "turns": 16,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "generate": {
+          "turns": 16,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "input_guard_memory": {
+          "turns": 16,
+          "mean": 804,
+          "p50": 772,
+          "p95": 849
+        }
+      }
+    }
+  }
+}

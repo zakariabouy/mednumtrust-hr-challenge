@@ -1,0 +1,11 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p80,bge-m3,retrieval_gold_50,hit@1,0.76,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p80,bge-m3,retrieval_gold_50,recall@5,0.98,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p80,bge-m3,retrieval_gold_50,mrr@10,0.8633333333333333,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p80,bge-m3,retrieval_gold_50,avg_tokens,88,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p80,bge-m3,retrieval_gold_50,chunks,71,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p90,bge-m3,retrieval_gold_50,hit@1,0.62,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p90,bge-m3,retrieval_gold_50,recall@5,0.96,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p90,bge-m3,retrieval_gold_50,mrr@10,0.7883333333333333,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p90,bge-m3,retrieval_gold_50,avg_tokens,125,50,"dense only, archived excluded, same script re-scores fixed/structure"
+2026-12-19T20:51:29,Adam Daoudi,b04ca8f-dirty,chunking,semantic_p90,bge-m3,retrieval_gold_50,chunks,50,50,"dense only, archived excluded, same script re-scores fixed/structure"

@@ -1,0 +1,25 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,none,-,followup_gold_20,hit@1,0.6,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,none,-,followup_gold_20,recall@5,0.95,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,none,-,followup_gold_20,mrr,0.7458,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,concat,-,followup_gold_20,hit@1,0.95,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,concat,-,followup_gold_20,recall@5,1.0,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,concat,-,followup_gold_20,mrr,0.975,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,followup_gold_20,hit@1,0.95,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,followup_gold_20,recall@5,1.0,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,followup_gold_20,mrr,0.975,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,oracle,-,followup_gold_20,hit@1,0.9,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,oracle,-,followup_gold_20,recall@5,1.0,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,oracle,-,followup_gold_20,mrr,0.95,20,
+2026-12-19T20:56:33,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,followup_gold_20,latency_p50_ms,544,20,
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,none_after_topic_change,-,retrieval_gold_50,hit@1,0.98,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,none_after_topic_change,-,retrieval_gold_50,recall@5,1.0,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,none_after_topic_change,-,retrieval_gold_50,mrr,0.99,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,concat_after_topic_change,-,retrieval_gold_50,hit@1,0.6,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,concat_after_topic_change,-,retrieval_gold_50,recall@5,0.96,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,concat_after_topic_change,-,retrieval_gold_50,mrr,0.78,50,previous turn: telework allowance
+2026-12-19T20:59:05,Adam Daoudi,70af2a5-dirty,reformulation,rewrite_after_topic_change,qwen2.5:7b,retrieval_gold_50,hit@1,0.98,50,previous turn: telework allowance
+2026-12-19T20:59:06,Adam Daoudi,70af2a5-dirty,reformulation,rewrite_after_topic_change,qwen2.5:7b,retrieval_gold_50,recall@5,1.0,50,previous turn: telework allowance
+2026-12-19T20:59:06,Adam Daoudi,70af2a5-dirty,reformulation,rewrite_after_topic_change,qwen2.5:7b,retrieval_gold_50,mrr,0.99,50,previous turn: telework allowance
+2026-12-19T20:59:06,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,retrieval_gold_50,fires_on_standalone,0.08,50,
+2026-12-19T20:59:06,Adam Daoudi,70af2a5-dirty,reformulation,rewrite,qwen2.5:7b,retrieval_gold_50,top1_changed_on_standalone,0,50,

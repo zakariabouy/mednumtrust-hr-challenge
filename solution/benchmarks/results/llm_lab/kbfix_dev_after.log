@@ -1,0 +1,56 @@
+SQL-001   ex=1 mode=example level=2 corr=0   3214 ms  
+SQL-002   ex=1 mode=example level=2 corr=0   4146 ms  
+SQL-003   ex=1 mode=example level=2 corr=0   4662 ms  
+SQL-004   ex=1 mode=example level=2 corr=0   7048 ms  
+SQL-005   ex=1 mode=example level=2 corr=0   3023 ms  
+SQL-006   ex=1 mode=example level=2 corr=0   5460 ms  
+SQL-007   ex=1 mode=example level=2 corr=0   5962 ms  
+SQL-008   ex=1 mode=example level=2 corr=0   5074 ms  
+SQL-009   ex=1 mode=example level=2 corr=0   3725 ms  
+SQL-010   ex=1 mode=example level=2 corr=0   6109 ms  
+SQL-011   ex=1 mode=example level=2 corr=0   3875 ms  
+SQL-012   ex=1 mode=example level=2 corr=0   7280 ms  
+SQL-013   ex=1 mode=example level=2 corr=0   3289 ms  
+SQL-014   ex=1 mode=example level=2 corr=0   5251 ms  
+HYB-001   ex=0 mode=example level=2 corr=0   4969 ms  
+HYB-002   ex=0 mode=example level=2 corr=0   3682 ms  
+OVR-001   ex=1 mode=example level=2 corr=0   4357 ms  
+OVR-002   ex=1 mode=example level=2 corr=0   5192 ms  
+LRN-001b  ex=1 mode=example level=2 corr=0   4047 ms  
+{
+  "tag": "kbfix-dev-after",
+  "pipeline_failures": 0,
+  "llm_model": "qwen2.5:7b",
+  "embedding_model": "bge-m3",
+  "n": 19,
+  "execution_accuracy": 0.8947,
+  "valid_sql_rate": 1.0,
+  "self_correction": {
+    "triggered": 0,
+    "success_rate": null
+  },
+  "share_per_retrieval_level": {
+    "2": 1.0
+  },
+  "execution_accuracy_per_level": {
+    "2": 0.8947
+  },
+  "table_recall": 0.9737,
+  "table_precision": 0.3368,
+  "latency_ms": {
+    "p50": 4662,
+    "p95": 7048
+  },
+  "llm_calls_per_question": 1.0526,
+  "fast_path_share": 0.9474,
+  "max_prompt_tokens": 2562,
+  "failed": [
+    "HYB-001",
+    "HYB-002"
+  ],
+  "by_language": {
+    "en": 1.0,
+    "fr": 0.8889
+  }
+}
+written to solution/benchmarks/results/nl2sql_eval_kbfix-dev-after.json

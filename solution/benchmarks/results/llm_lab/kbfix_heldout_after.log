@@ -1,0 +1,88 @@
+HO-02     ex=0 mode=example level=2 corr=0   3864 ms  
+HO-04     ex=1 mode=example level=2 corr=0   6804 ms  
+HO-05     ex=1 mode=example level=2 corr=0  11660 ms  
+HO-06     ex=1 mode=example level=2 corr=0   6237 ms  
+HO-07     ex=1 mode=example level=2 corr=0   5171 ms  
+HO-08     ex=0 mode=example level=2 corr=0   8415 ms  
+HO-09     ex=0 mode=example level=2 corr=1   8782 ms  SqlGuard: parse error: Invalid expression / Unexpected token. Line 4, Col: 23.
+HO-10     ex=0 mode=example level=2 corr=1   8501 ms  UndefinedColumn: column te.cost_eur does not exist
+HO-11     ex=1 mode=example level=2 corr=1   6439 ms  
+HO-12     ex=0 mode=example level=2 corr=0   4833 ms  
+HO-13     ex=1 mode=example level=2 corr=0   6119 ms  
+HO-14     ex=1 mode=example level=2 corr=0   4209 ms  
+HO-15     ex=1 mode=example level=2 corr=0   6544 ms  
+HO-16     ex=0 mode=example level=2 corr=0   8089 ms  UndefinedTable: missing FROM-clause entry for table "ae"
+HO-17     ex=1 mode=example level=4 corr=0   6085 ms  
+HO-18     ex=1 mode=example level=2 corr=0   3507 ms  
+HO-19     ex=1 mode=example level=2 corr=0   4852 ms  
+HO-20     ex=1 mode=example level=4 corr=0   5733 ms  
+HO-21     ex=1 mode=example level=2 corr=0   4568 ms  
+HO-22     ex=0 mode=example level=2 corr=0   5873 ms  
+HO-23     ex=1 mode=example level=2 corr=0   8056 ms  
+HO-24     ex=0 mode=example level=2 corr=0   4794 ms  
+HO-25     ex=0 mode=example level=2 corr=0   7881 ms  UndefinedColumn: column s.grade does not exist
+HO-26     ex=1 mode=example level=2 corr=0   4952 ms  
+HO-27     ex=1 mode=example level=2 corr=0   6358 ms  
+HO-28     ex=1 mode=example level=2 corr=0   3632 ms  
+HO-29     ex=1 mode=example level=4 corr=0   4755 ms  
+HO-30     ex=1 mode=example level=2 corr=1   5443 ms  
+HO-31     ex=1 mode=example level=2 corr=0   4127 ms  
+HO-32     ex=1 mode=example level=2 corr=0   4776 ms  
+HO-33     ex=1 mode=example level=2 corr=1   5838 ms  
+HO-34     ex=1 mode=example level=2 corr=0   4537 ms  
+HO-35     ex=1 mode=example level=2 corr=0   6705 ms  
+HO-36     ex=1 mode=example level=2 corr=0   5340 ms  
+HO-37     ex=0 mode=example level=2 corr=0   6087 ms  
+HO-38     ex=1 mode=example level=2 corr=0   6395 ms  
+HO-39     ex=1 mode=example level=2 corr=0   4231 ms  
+HO-40     ex=0 mode=example level=2 corr=0   6042 ms  
+HO-41     ex=1 mode=example level=2 corr=0   4002 ms  
+HO-42     ex=1 mode=example level=2 corr=0   4468 ms  
+{
+  "tag": "kbfix-heldout-after",
+  "pipeline_failures": 0,
+  "llm_model": "qwen2.5:7b",
+  "embedding_model": "bge-m3",
+  "n": 40,
+  "execution_accuracy": 0.725,
+  "valid_sql_rate": 0.9,
+  "self_correction": {
+    "triggered": 5,
+    "success_rate": 0.6
+  },
+  "share_per_retrieval_level": {
+    "2": 0.925,
+    "4": 0.075
+  },
+  "execution_accuracy_per_level": {
+    "2": 0.7027,
+    "4": 1.0
+  },
+  "table_recall": 0.975,
+  "table_precision": 0.3363,
+  "latency_ms": {
+    "p50": 5785.5,
+    "p95": 8501
+  },
+  "llm_calls_per_question": 1.325,
+  "fast_path_share": 0.8,
+  "max_prompt_tokens": 2646,
+  "failed": [
+    "HO-02",
+    "HO-08",
+    "HO-09",
+    "HO-10",
+    "HO-12",
+    "HO-16",
+    "HO-22",
+    "HO-24",
+    "HO-25",
+    "HO-37",
+    "HO-40"
+  ],
+  "by_language": {
+    "en": 1.0,
+    "fr": 0.6452
+  }
+}
+written to solution/benchmarks/results/nl2sql_eval_kbfix-heldout-after.json

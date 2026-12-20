@@ -1,0 +1,94 @@
+HO-02     ex=0 mode=example level=2 corr=0   3882 ms  
+HO-04     ex=1 mode=example level=2 corr=0   6677 ms  
+HO-05     ex=0 mode=example level=2 corr=0   9117 ms  
+HO-06     ex=0 mode=example level=2 corr=1   8945 ms  CardinalityViolation: more than one row returned by a subquery used as an expression
+HO-07     ex=1 mode=example level=2 corr=0   4285 ms  
+HO-08     ex=1 mode=example level=2 corr=0   6736 ms  
+HO-09     ex=0 mode=example level=2 corr=0   5185 ms  
+HO-10     ex=0 mode=example level=2 corr=1   8402 ms  UndefinedColumn: column te.cost_eur does not exist
+HO-11     ex=1 mode=example level=2 corr=1   6372 ms  
+HO-12     ex=1 mode=example level=2 corr=1   6820 ms  
+HO-13     ex=1 mode=example level=2 corr=0   5868 ms  
+HO-14     ex=1 mode=example level=2 corr=0   4195 ms  
+HO-15     ex=1 mode=example level=2 corr=0   7382 ms  
+HO-16     ex=0 mode=example level=2 corr=0   5790 ms  
+HO-17     ex=1 mode=example level=4 corr=0   7320 ms  
+HO-18     ex=0 mode=example level=2 corr=0   3805 ms  
+HO-19     ex=0 mode=example level=2 corr=0   4409 ms  
+HO-20     ex=0 mode=example level=4 corr=0   6458 ms  
+HO-21     ex=1 mode=example level=2 corr=0   4376 ms  
+HO-22     ex=1 mode=example level=2 corr=0   7753 ms  
+HO-23     ex=1 mode=example level=2 corr=0   7824 ms  
+HO-24     ex=0 mode=example level=2 corr=0   5610 ms  
+HO-25     ex=0 mode=example level=2 corr=0   8861 ms  UndefinedColumn: column sr.new_base_salary does not exist
+HO-26     ex=1 mode=example level=2 corr=0   5028 ms  
+HO-27     ex=0 mode=example level=2 corr=0   6632 ms  
+HO-28     ex=0 mode=example level=2 corr=0   3544 ms  
+HO-29     ex=1 mode=example level=4 corr=0   4576 ms  
+HO-30     ex=1 mode=example level=2 corr=1   5621 ms  
+HO-31     ex=0 mode=example level=2 corr=0   4403 ms  
+HO-32     ex=0 mode=example level=2 corr=0   5344 ms  
+HO-33     ex=0 mode=example level=2 corr=1   6238 ms  
+HO-34     ex=1 mode=example level=2 corr=0   4752 ms  
+HO-35     ex=1 mode=example level=2 corr=0   6383 ms  
+HO-36     ex=1 mode=example level=2 corr=0   5357 ms  
+HO-37     ex=1 mode=example level=2 corr=0   4569 ms  
+HO-38     ex=1 mode=example level=2 corr=0   6316 ms  
+HO-39     ex=1 mode=example level=2 corr=0   4205 ms  
+HO-40     ex=0 mode=example level=2 corr=0   6067 ms  
+HO-41     ex=1 mode=example level=2 corr=0   3870 ms  
+HO-42     ex=1 mode=example level=2 corr=0   3795 ms  
+{
+  "tag": "kbfix-heldout-before",
+  "pipeline_failures": 0,
+  "llm_model": "qwen2.5:7b",
+  "embedding_model": "bge-m3",
+  "n": 40,
+  "execution_accuracy": 0.575,
+  "valid_sql_rate": 0.925,
+  "self_correction": {
+    "triggered": 6,
+    "success_rate": 0.6667
+  },
+  "share_per_retrieval_level": {
+    "2": 0.925,
+    "4": 0.075
+  },
+  "execution_accuracy_per_level": {
+    "2": 0.5676,
+    "4": 0.6667
+  },
+  "table_recall": 0.975,
+  "table_precision": 0.3363,
+  "latency_ms": {
+    "p50": 5705.5,
+    "p95": 8861
+  },
+  "llm_calls_per_question": 1.35,
+  "fast_path_share": 0.8,
+  "max_prompt_tokens": 2432,
+  "failed": [
+    "HO-02",
+    "HO-05",
+    "HO-06",
+    "HO-09",
+    "HO-10",
+    "HO-16",
+    "HO-18",
+    "HO-19",
+    "HO-20",
+    "HO-24",
+    "HO-25",
+    "HO-27",
+    "HO-28",
+    "HO-31",
+    "HO-32",
+    "HO-33",
+    "HO-40"
+  ],
+  "by_language": {
+    "en": 0.5556,
+    "fr": 0.5806
+  }
+}
+written to solution/benchmarks/results/nl2sql_eval_kbfix-heldout-before.json

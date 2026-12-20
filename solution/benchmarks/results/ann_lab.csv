@@ -1,0 +1,64 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T23:04:03,Adam Daoudi,069bc59-dirty,ann_lab,exact-python (production),bge-m3,real_64,gold_hit@1,0.9,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-python (production),bge-m3,real_64,gold_recall@5,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-python (production),bge-m3,real_64,overlap@5_vs_exact,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-python (production),bge-m3,real_64,latency_p50_ms,3.91,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-python (production),bge-m3,real_64,latency_p95_ms,4.985,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,real_64,gold_hit@1,0.9,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,real_64,gold_recall@5,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,real_64,overlap@5_vs_exact,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,real_64,latency_p50_ms,0.333,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,real_64,latency_p95_ms,0.58,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,gold_hit@1,0.9,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,gold_recall@5,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,overlap@5_vs_exact,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,latency_p50_ms,0.328,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,latency_p95_ms,0.451,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,build_s,0.009,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,real_64,index_kb,520,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,gold_hit@1,0.74,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,gold_recall@5,0.78,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,overlap@5_vs_exact,0.56,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,latency_p50_ms,0.235,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,latency_p95_ms,0.307,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,build_s,0.002,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes1,bge-m3,real_64,index_kb,584,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,gold_hit@1,0.9,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,gold_recall@5,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,overlap@5_vs_exact,1.0,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,latency_p50_ms,0.293,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,latency_p95_ms,0.315,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,build_s,0.002,50,
+2026-12-19T23:04:04,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists8 probes8,bge-m3,real_64,index_kb,584,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,scale_100064,recall@10_vs_exact,1.0,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,scale_100064,latency_p50_ms,194.466,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact-sql (seq scan),bge-m3,scale_100064,latency_p95_ms,199.228,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,scale_100064,recall@10_vs_exact,0.67,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,scale_100064,latency_p50_ms,0.862,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,scale_100064,latency_p95_ms,1.314,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,scale_100064,build_s,13.7,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef40,bge-m3,scale_100064,index_mb,781.8,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef200,bge-m3,scale_100064,recall@10_vs_exact,0.718,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef200,bge-m3,scale_100064,latency_p50_ms,0.869,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef200,bge-m3,scale_100064,latency_p95_ms,1.625,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef200,bge-m3,scale_100064,build_s,13.7,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,hnsw m16 ef200,bge-m3,scale_100064,index_mb,781.8,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes1,bge-m3,scale_100064,recall@10_vs_exact,0.92,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes1,bge-m3,scale_100064,latency_p50_ms,2.33,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes1,bge-m3,scale_100064,latency_p95_ms,3.73,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes1,bge-m3,scale_100064,build_s,7.3,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes1,bge-m3,scale_100064,index_mb,784.2,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes20,bge-m3,scale_100064,recall@10_vs_exact,1.0,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes20,bge-m3,scale_100064,latency_p50_ms,22.536,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes20,bge-m3,scale_100064,latency_p95_ms,28.481,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes20,bge-m3,scale_100064,build_s,7.3,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,ivfflat lists316 probes20,bge-m3,scale_100064,index_mb,784.2,50,"semi-synthetic distractors, cosine 0.5-0.9 to a real chunk"
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact on filtered rows (seq scan),bge-m3,filter_100064,queries_short_of_k,0,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact on filtered rows (seq scan),bge-m3,filter_100064,recall@5_vs_exact,1.0,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,exact on filtered rows (seq scan),bge-m3,filter_100064,latency_p50_ms,2.291,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, post-filter",bge-m3,filter_100064,queries_short_of_k,50,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, post-filter",bge-m3,filter_100064,recall@5_vs_exact,0.172,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, post-filter",bge-m3,filter_100064,latency_p50_ms,0.483,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, iterative scan",bge-m3,filter_100064,queries_short_of_k,2,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, iterative scan",bge-m3,filter_100064,recall@5_vs_exact,0.46,50,
+2026-12-19T23:04:56,Adam Daoudi,069bc59-dirty,ann_lab,"hnsw ef40, iterative scan",bge-m3,filter_100064,latency_p50_ms,1.389,50,

@@ -1,0 +1,4579 @@
+{
+ "dense/fixed/bge-m3": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.7,
+   "mrr@10": 0.8247,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0311
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 5,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#002"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 5,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#002"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#002"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#002"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#001"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#000"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#001"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#000"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "dense",
+   "strategy": "fixed",
+   "model": "bge-m3"
+  }
+ },
+ "dense/structure/bge-m3": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.9,
+   "mrr@10": 0.944,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0303
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#003"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#002"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#001"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 5,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#003"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "dense",
+   "strategy": "structure",
+   "model": "bge-m3"
+  }
+ },
+ "sparse/fixed": {
+  "metrics": {
+   "recall@5": 0.96,
+   "hit@1": 0.8,
+   "mrr@10": 0.85,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0053
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#001"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#000"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#000"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#002"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#000"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "sparse",
+   "strategy": "fixed"
+  }
+ },
+ "sparse/structure": {
+  "metrics": {
+   "recall@5": 0.94,
+   "hit@1": 0.74,
+   "mrr@10": 0.8329,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0049
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#002"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#008"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 7,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "sparse",
+   "strategy": "structure"
+  }
+ },
+ "hybrid/fixed/bge-m3": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.74,
+   "mrr@10": 0.8583,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0505
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#001"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#002"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#000"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#001"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#002"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#000"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "hybrid",
+   "strategy": "fixed",
+   "model": "bge-m3"
+  }
+ },
+ "hybrid/structure/bge-m3": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.94,
+   "mrr@10": 0.9617,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0404
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#002"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#003"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "hybrid",
+   "strategy": "structure",
+   "model": "bge-m3"
+  }
+ },
+ "dense/structure/e5-base": {
+  "metrics": {
+   "recall@5": 0.98,
+   "hit@1": 0.88,
+   "mrr@10": 0.9295,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0066
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#003"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#001"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 7,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#002"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#003"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#002"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "dense",
+   "strategy": "structure",
+   "model": "intfloat/multilingual-e5-base"
+  }
+ },
+ "dense/structure/MiniLM": {
+  "metrics": {
+   "recall@5": 0.82,
+   "hit@1": 0.5,
+   "mrr@10": 0.6337,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.0049
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 5,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#004"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 10,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 10,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#001"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#001"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 6,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#000"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#000"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#000"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": null,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 5,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   }
+  ],
+  "kwargs": {
+   "mode": "dense",
+   "strategy": "structure",
+   "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  }
+ },
+ "hybrid/structure/bge-m3/archived-included": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.88,
+   "mrr@10": 0.9317,
+   "archived@5": 0.12,
+   "latency_p50_s": 0.052
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": true,
+    "top1": "intranet_politique_teletravail_v2#structure#000"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": true,
+    "top1": "intranet_politique_teletravail_v2#structure#000"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": true,
+    "top1": "intranet_politique_teletravail_v2#structure#000"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": true,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": true,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 3,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#003"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": true,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 4,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "hybrid",
+   "strategy": "structure",
+   "model": "bge-m3",
+   "include_archived": true
+  }
+ },
+ "hybrid/structure/bge-m3+rerank": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.98,
+   "mrr@10": 0.99,
+   "archived@5": 0.0,
+   "latency_p50_s": 1.0521
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#001"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#002"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#003"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#004"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#005"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#006"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#structure#007"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#002"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#003"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#004"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#structure#002"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#001"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#002"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#003"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#structure#004"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#001"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#002"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#structure#003"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#002"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#001"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#003"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#structure#004"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#structure#002"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#structure#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#003"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#002"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#structure#005"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#002"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#structure#005"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#003"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#structure#001"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#structure#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#001"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#structure#002"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#structure#001"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#001"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#002"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#structure#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "hybrid",
+   "strategy": "structure",
+   "model": "bge-m3",
+   "rerank": true
+  }
+ },
+ "hybrid/fixed/bge-m3+rerank": {
+  "metrics": {
+   "recall@5": 1.0,
+   "hit@1": 0.96,
+   "mrr@10": 0.98,
+   "archived@5": 0.0,
+   "latency_p50_s": 0.8001
+  },
+  "per_question": [
+   {
+    "id": "R01",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R02",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R03",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R04",
+    "trap": null,
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R05",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#001"
+   },
+   {
+    "id": "R06",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#002"
+   },
+   {
+    "id": "R07",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#002"
+   },
+   {
+    "id": "R08",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R09",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#003"
+   },
+   {
+    "id": "R10",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 2,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_conges_absences_2026#fixed#000"
+   },
+   {
+    "id": "R11",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R12",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R13",
+    "trap": "D4_archived",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#002"
+   },
+   {
+    "id": "R14",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R15",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#001"
+   },
+   {
+    "id": "R16",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_politique_teletravail_v3_2026#fixed#000"
+   },
+   {
+    "id": "R17",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#000"
+   },
+   {
+    "id": "R18",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R19",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#001"
+   },
+   {
+    "id": "R20",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_grille_salariale_et_remuneration_2026#fixed#002"
+   },
+   {
+    "id": "R21",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R22",
+    "trap": "D12_site",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R23",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R24",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#000"
+   },
+   {
+    "id": "R25",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "finance_note_frais_deplacements_2026#fixed#001"
+   },
+   {
+    "id": "R26",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R27",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#000"
+   },
+   {
+    "id": "R28",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R29",
+    "trap": "D5_scan",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_accords_accord_mutuelle_prevoyance_2025_scan#fixed#001"
+   },
+   {
+    "id": "R30",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_mutuelle_prevoyance#fixed#000"
+   },
+   {
+    "id": "R31",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R32",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R33",
+    "trap": "D7_image",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "direction_organigramme_gouvernance_2026#fixed#000"
+   },
+   {
+    "id": "R34",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R35",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#000"
+   },
+   {
+    "id": "R36",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "rh_politiques_guide_onboarding_nouveaux_arrivants#fixed#001"
+   },
+   {
+    "id": "R37",
+    "trap": "D10_self_correcting",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R38",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#000"
+   },
+   {
+    "id": "R39",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_faq_rh#fixed#001"
+   },
+   {
+    "id": "R40",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#002"
+   },
+   {
+    "id": "R41",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_catalogue_formations#fixed#000"
+   },
+   {
+    "id": "R42",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R43",
+    "trap": "D11_future",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_actualites_2026_10_15_resultats_nao_2027#fixed#000"
+   },
+   {
+    "id": "R44",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R45",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_charte_informatique#fixed#000"
+   },
+   {
+    "id": "R46",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R47",
+    "trap": null,
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_code_de_conduite#fixed#000"
+   },
+   {
+    "id": "R48",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R49",
+    "trap": "D9_lang",
+    "lang": "fr",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   },
+   {
+    "id": "R50",
+    "trap": "D9_lang",
+    "lang": "en",
+    "rank": 1,
+    "archived_top5": false,
+    "top1": "intranet_careers_internal_mobility#fixed#000"
+   }
+  ],
+  "kwargs": {
+   "mode": "hybrid",
+   "strategy": "fixed",
+   "model": "bge-m3",
+   "rerank": true
+  }
+ }
+}

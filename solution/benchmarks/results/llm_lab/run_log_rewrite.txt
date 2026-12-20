@@ -1,0 +1,114 @@
+=== 01:11:04 UTC  arm base1: qwen2.5:7b
+ parameters 7.6B 
+ quantization Q4_K_M 
+NAME             ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5:7b       845dbda0ea48    4.6 GB    100% GPU     4096       llamacpp    4 minutes from now    
+bge-m3:latest    790764642607    664 MB    100% GPU     4096       llamacpp    4 minutes from now    
+  F01  none=None concat=1 rewrite=1 oracle=1   'Et le plafond mensuel ?' -> "Quel est le plafond mensuel pour l'indemnité de télétravail ?"
+  F02  none=1 concat=1 rewrite=1 oracle=1   'Et pour le mariage de mon enfant ?' -> 'Combien de jours de congé pour le mariage de mon enfant ?'
+  F03  none=3 concat=1 rewrite=1 oracle=1   'Et à Lyon ?' -> "Quel est le plafond de remboursement d'un repas à Lyon ?"
+  F04  none=4 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> "Quel est le plafond d'une nuit d'hôtel à Tunis ?"
+  F05  none=2 concat=1 rewrite=1 oracle=1   'Et pour le support client ?' -> 'Combien de jours de télétravail par semaine pour le support client ?'
+  F06  none=2 concat=1 rewrite=1 oracle=1   'Et pour un CDD ?' -> "Quelle est la durée de la période d'essai d'un CDD ?"
+  F07  none=2 concat=1 rewrite=1 oracle=1   'Et la formule Famille ?' -> 'Combien coûte la formule Famille ?'
+  F08  none=1 concat=1 rewrite=1 oracle=1   'Et le maximum ?' -> 'Quel est le salaire maximum du grade G5 ?'
+  F09  none=1 concat=1 rewrite=1 oracle=1   'Et les non-cadres ?' -> 'Combien de jours de RTT pour les non-cadres ?'
+  F10  none=6 concat=1 rewrite=1 oracle=1   'Et pour plus de 3 jours ?' -> 'Quel délai de prévenance pour poser plus de 3 jours de congé ?'
+  F11  none=1 concat=1 rewrite=1 oracle=1   'Et en cas de naissances multiples ?' -> 'Combien de jours dure le congé paternité en cas de naissances multiples ?'
+  F12  none=1 concat=1 rewrite=1 oracle=1   'Et pour le dentaire ?' -> 'Quel est le remboursement dentaire de la mutuelle ?'
+  F13  none=10 concat=1 rewrite=1 oracle=1   'Combien de jours par an ?' -> "Combien de jours par an peut-on télétravailler depuis l'étranger ?"
+  F14  none=5 concat=2 rewrite=2 oracle=3   'Et pour un problème de matériel ?' -> 'Qui contacter pour un problème de matériel ?'
+  F15  none=1 concat=1 rewrite=2 oracle=2   'Et celle sur le phishing ?' -> "Combien d'heures dure la formation sur le phishing ?"
+  F16  none=None concat=1 rewrite=1 oracle=2   'Dans quel délai faut-il la demander ?' -> "Dans quel délai faut-il demander l'allocation d'équipement pour le télétravail ?"
+  F17  none=1 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> 'Combien de jours de congés payés par an en Tunisie ?'
+  F18  none=4 concat=2 rewrite=4 oracle=1   'Et pour les transports ?' -> 'Et pour les transports ?'
+  F19  none=1 concat=1 rewrite=1 oracle=1   "Et en cas d'invalidité ?" -> "Quel est le montant en cas d'invalidité dans le cadre de la prévoyance ?"
+  F20  none=2 concat=2 rewrite=2 oracle=2   'And for my wedding?' -> 'How many days of paid leave do I get for my wedding per year?'
+
+  none     hit@1 0.40  recall@5 0.80  MRR 0.565
+  concat   hit@1 0.85  recall@5 1.00  MRR 0.925
+  rewrite  hit@1 0.80  recall@5 1.00  MRR 0.887
+  oracle   hit@1 0.80  recall@5 1.00  MRR 0.892
+  rewrite latency p50 526 ms, max 972 ms
+  standalone gold questions: rewrite fired on 4/50, top-1 changed on 0
+  topic change  none     hit@1 0.94  recall@5 1.00  MRR 0.962
+  topic change  concat   hit@1 0.50  recall@5 0.94  MRR 0.671
+  topic change  rewrite  hit@1 0.94  recall@5 1.00  MRR 0.962
+written: benchmarks/results/llm_lab/e2_rewrite_base1.json
+=== 01:11:29 UTC  arm small: qwen2.5:1.5b
+ parameters 1.5B 
+ quantization Q4_K_M 
+NAME             ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5:1.5b     65ec06548149    1.1 GB    100% GPU     4096       llamacpp    4 minutes from now    
+bge-m3:latest    790764642607    664 MB    100% GPU     4096       llamacpp    4 minutes from now    
+qwen2.5:7b       845dbda0ea48    4.6 GB    100% GPU     4096       llamacpp    4 minutes from now    
+  F01  none=None concat=1 rewrite=None oracle=1   'Et le plafond mensuel ?' -> 'Et le plafond mensuel ?'
+  F02  none=1 concat=1 rewrite=1 oracle=1   'Et pour le mariage de mon enfant ?' -> 'Combien de jours de congé pour le mariage de mon enfant ?'
+  F03  none=3 concat=1 rewrite=1 oracle=1   'Et à Lyon ?' -> "Quel est le plafond de remboursement d'un repas à Lyon ?"
+  F04  none=4 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> "Quel est le plafond d'une nuit d'hôtel à Tunis ?"
+  F05  none=2 concat=1 rewrite=1 oracle=1   'Et pour le support client ?' -> 'Combien de jours de télétravail par semaine pour le support client ?'
+  F06  none=2 concat=1 rewrite=1 oracle=1   'Et pour un CDD ?' -> "Quelle est la durée de la période d'essai d'un CDD ?"
+  F07  none=2 concat=1 rewrite=1 oracle=1   'Et la formule Famille ?' -> 'Combien coûte la formule Famille de la mutuelle ?'
+  F08  none=1 concat=1 rewrite=1 oracle=1   'Et le maximum ?' -> 'Quel est le salaire maximum du grade G5 ?'
+  F09  none=1 concat=1 rewrite=1 oracle=1   'Et les non-cadres ?' -> 'Combien de jours de RTT pour les non-cadres ?'
+  F10  none=6 concat=1 rewrite=1 oracle=1   'Et pour plus de 3 jours ?' -> 'Quel délai de prévenance pour poser plus de 3 jours de congé ?'
+  F11  none=1 concat=1 rewrite=1 oracle=1   'Et en cas de naissances multiples ?' -> 'Combien de jours dure le congé paternité en cas de naissances multiples ?'
+  F12  none=1 concat=1 rewrite=1 oracle=1   'Et pour le dentaire ?' -> 'Et pour le dentaire ?'
+  F13  none=10 concat=1 rewrite=10 oracle=1   'Combien de jours par an ?' -> 'Combien de jours par an ?'
+  F14  none=5 concat=2 rewrite=2 oracle=3   'Et pour un problème de matériel ?' -> 'Qui contacter pour un problème de matériel ?'
+  F15  none=1 concat=1 rewrite=2 oracle=2   'Et celle sur le phishing ?' -> "Combien d'heures dure la formation sur le phishing ?"
+  F16  none=None concat=1 rewrite=1 oracle=2   'Dans quel délai faut-il la demander ?' -> "Quel délai faut-il demander pour l'allocation d'équipement pour le télétravail ?"
+  F17  none=1 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> 'Combien de jours de congés payés par an en Tunisie ?'
+  F18  none=4 concat=2 rewrite=4 oracle=1   'Et pour les transports ?' -> 'Et pour les transports ?'
+  F19  none=1 concat=1 rewrite=1 oracle=1   "Et en cas d'invalidité ?" -> "Et en cas d'invalidité ?"
+  F20  none=2 concat=2 rewrite=2 oracle=2   'And for my wedding?' -> 'And for my wedding?'
+
+  none     hit@1 0.40  recall@5 0.80  MRR 0.565
+  concat   hit@1 0.85  recall@5 1.00  MRR 0.925
+  rewrite  hit@1 0.70  recall@5 0.90  MRR 0.792
+  oracle   hit@1 0.80  recall@5 1.00  MRR 0.892
+  rewrite latency p50 208 ms, max 305 ms
+  standalone gold questions: rewrite fired on 4/50, top-1 changed on 0
+  topic change  none     hit@1 0.94  recall@5 1.00  MRR 0.962
+  topic change  concat   hit@1 0.50  recall@5 0.94  MRR 0.671
+  topic change  rewrite  hit@1 0.94  recall@5 1.00  MRR 0.962
+written: benchmarks/results/llm_lab/e2_rewrite_small.json
+=== 01:11:45 UTC  arm base2: qwen2.5:7b
+ parameters 7.6B 
+ quantization Q4_K_M 
+NAME             ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5:7b       845dbda0ea48    4.6 GB    100% GPU     4096       llamacpp    4 minutes from now    
+bge-m3:latest    790764642607    664 MB    100% GPU     4096       llamacpp    4 minutes from now    
+qwen2.5:1.5b     65ec06548149    1.1 GB    100% GPU     4096       llamacpp    4 minutes from now    
+  F01  none=None concat=1 rewrite=1 oracle=1   'Et le plafond mensuel ?' -> "Quel est le plafond mensuel pour l'indemnité de télétravail ?"
+  F02  none=1 concat=1 rewrite=1 oracle=1   'Et pour le mariage de mon enfant ?' -> 'Combien de jours de congé pour le mariage de mon enfant ?'
+  F03  none=3 concat=1 rewrite=1 oracle=1   'Et à Lyon ?' -> "Quel est le plafond de remboursement d'un repas à Lyon ?"
+  F04  none=4 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> "Quel est le plafond d'une nuit d'hôtel à Tunis ?"
+  F05  none=2 concat=1 rewrite=1 oracle=1   'Et pour le support client ?' -> 'Combien de jours de télétravail par semaine pour le support client ?'
+  F06  none=2 concat=1 rewrite=1 oracle=1   'Et pour un CDD ?' -> "Quelle est la durée de la période d'essai d'un CDD ?"
+  F07  none=2 concat=1 rewrite=1 oracle=1   'Et la formule Famille ?' -> 'Combien coûte la formule Famille ?'
+  F08  none=1 concat=1 rewrite=1 oracle=1   'Et le maximum ?' -> 'Quel est le salaire maximum du grade G5 ?'
+  F09  none=1 concat=1 rewrite=1 oracle=1   'Et les non-cadres ?' -> 'Combien de jours de RTT pour les non-cadres ?'
+  F10  none=6 concat=1 rewrite=1 oracle=1   'Et pour plus de 3 jours ?' -> 'Quel délai de prévenance pour poser plus de 3 jours de congé ?'
+  F11  none=1 concat=1 rewrite=1 oracle=1   'Et en cas de naissances multiples ?' -> 'Combien de jours dure le congé paternité en cas de naissances multiples ?'
+  F12  none=1 concat=1 rewrite=1 oracle=1   'Et pour le dentaire ?' -> 'Quel est le remboursement dentaire de la mutuelle ?'
+  F13  none=10 concat=1 rewrite=1 oracle=1   'Combien de jours par an ?' -> "Combien de jours par an peut-on télétravailler depuis l'étranger ?"
+  F14  none=5 concat=2 rewrite=2 oracle=3   'Et pour un problème de matériel ?' -> 'Qui contacter pour un problème de matériel ?'
+  F15  none=1 concat=1 rewrite=2 oracle=2   'Et celle sur le phishing ?' -> "Combien d'heures dure la formation sur le phishing ?"
+  F16  none=None concat=1 rewrite=1 oracle=2   'Dans quel délai faut-il la demander ?' -> "Dans quel délai faut-il demander l'allocation d'équipement pour le télétravail ?"
+  F17  none=1 concat=1 rewrite=1 oracle=1   'Et à Tunis ?' -> 'Combien de jours de congés payés par an en Tunisie ?'
+  F18  none=4 concat=2 rewrite=4 oracle=1   'Et pour les transports ?' -> 'Et pour les transports ?'
+  F19  none=1 concat=1 rewrite=1 oracle=1   "Et en cas d'invalidité ?" -> "Quel est le montant en cas d'invalidité dans le cadre de la prévoyance ?"
+  F20  none=2 concat=2 rewrite=2 oracle=2   'And for my wedding?' -> 'How many days of paid leave do I get for my wedding per year?'
+
+  none     hit@1 0.40  recall@5 0.80  MRR 0.565
+  concat   hit@1 0.85  recall@5 1.00  MRR 0.925
+  rewrite  hit@1 0.80  recall@5 1.00  MRR 0.887
+  oracle   hit@1 0.80  recall@5 1.00  MRR 0.892
+  rewrite latency p50 532 ms, max 671 ms
+  standalone gold questions: rewrite fired on 4/50, top-1 changed on 0
+  topic change  none     hit@1 0.94  recall@5 1.00  MRR 0.962
+  topic change  concat   hit@1 0.50  recall@5 0.94  MRR 0.671
+  topic change  rewrite  hit@1 0.94  recall@5 1.00  MRR 0.962
+written: benchmarks/results/llm_lab/e2_rewrite_base2.json
+=== 01:12:09 UTC done e2-rewrite

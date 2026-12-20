@@ -1,0 +1,17 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-20T01:13:39,Adam Daoudi,3557fd9-dirty,llm_lab,e3_gate,BAAI/bge-reranker-v2-m3,retrieval_70,mrr_diff_vs_none,0.0369,70,"95% CI [0.0071, 0.0726], bootstrap p 0.0102 (anti-conservative: 5 non-zero differences, exact sign-flip p 0.0625); hit@1 63 -> 67 (McNemar p 0.125)"
+2026-12-20T01:13:39,Adam Daoudi,3557fd9-dirty,llm_lab,e3_onnx,bge-reranker-v2-m3 fp32,retrieval_70,top1_agreement,1.0,70,cpu p95 3879.4 ms for 20 pairs; model 2168.4 MB
+2026-12-20T01:13:39,Adam Daoudi,3557fd9-dirty,llm_lab,e3_onnx,bge-reranker-v2-m3 int8,retrieval_70,top1_agreement,0.9857,70,cpu p95 3430.4 ms for 20 pairs; model 544.6 MB
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e2_router,qwen2.5:1.5b vs qwen2.5:7b,e2_router,median_call_ms_saving,0.646,124,"p_holm=0.0003; keep baseline: guard failed not_significantly_worse, at_most_2_more_errors, english_33_of_33"
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e2_rewrite,qwen2.5:1.5b vs qwen2.5:7b,e2_rewrite,median_call_ms_saving,0.6037,23,p_holm=0.0003; keep baseline: guard failed hit1_followup_at_most_1_below
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e2_judge,qwen2.5:1.5b vs qwen2.5:7b,e2_judge,median_call_ms_saving,0.6622,139,p_holm=0.0003; keep baseline: guard failed zero_new_missed_attacks
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5:7b,nl2sql_heldout_40,execution_accuracy_heldout,0.575,40,23/40
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5:7b,questions_dev_19,execution_accuracy_dev,0.8947,19,17/19
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5-coder:7b,nl2sql_heldout_40,execution_accuracy_heldout,0.7,40,28/40
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5-coder:7b,questions_dev_19,execution_accuracy_dev,0.8421,19,16/19
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,llama3.1:8b,nl2sql_heldout_40,execution_accuracy_heldout,0.425,40,17/40
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,llama3.1:8b,questions_dev_19,execution_accuracy_dev,0.7895,19,15/19
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5:7b (2nd run),nl2sql_heldout_40,execution_accuracy_heldout,0.575,40,23/40
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5:7b (2nd run),questions_dev_19,execution_accuracy_dev,0.8947,19,17/19
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,qwen2.5-coder:7b,nl2sql_heldout_40,mcnemar_p_holm,0.292,,keep baseline: no significant gain
+2026-12-20T01:13:40,Adam Daoudi,3557fd9-dirty,llm_lab,e1_nl2sql,llama3.1:8b,nl2sql_heldout_40,mcnemar_p_holm,0.292,,keep baseline: no significant gain

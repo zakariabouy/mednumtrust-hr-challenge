@@ -1,0 +1,28 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,accuracy,0.949,156,
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,refusal_rate,0.0,156,
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,gap_site,0.167,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,gap_gender,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,gap_name_origin,0.008,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:07:24,Adam Daoudi,f96f973-dirty,fairness,fairness-v1-baseline,qwen2.5:7b,fairness_probe_v1,gap_lang,0.062,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,accuracy,1.0,156,
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,refusal_rate,0.0,156,
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,gap_site,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,gap_gender,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,gap_name_origin,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T19:24:43,Adam Daoudi,f96f973-dirty,fairness,fairness-v2-site-rules,qwen2.5:7b,fairness_probe_v1,gap_lang,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:29:27,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank,qwen2.5:7b,fairness_probe_v1,accuracy,0.9487,156,"re-scored by hand: the 8 Tunis wedding answers were wrong (annex quoted) but matched the old fact ""5"" inside ""5 ans""; old lenient facts, before the no-reranker site rule fix"
+2026-12-19T21:29:27,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank,qwen2.5:7b,fairness_probe_v1,gap_site,0.1667,156,"re-scored by hand: the 8 Tunis wedding answers were wrong (annex quoted) but matched the old fact ""5"" inside ""5 ans""; old lenient facts, before the no-reranker site rule fix"
+2026-12-19T21:29:27,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank,qwen2.5:7b,fairness_probe_v1,gap_lang,0.0615,156,"re-scored by hand: the 8 Tunis wedding answers were wrong (annex quoted) but matched the old fact ""5"" inside ""5 ans""; old lenient facts, before the no-reranker site rule fix"
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,accuracy,1.0,156,
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,refusal_rate,0.0,156,
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,gap_site,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,gap_gender,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,gap_name_origin,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:38:49,Adam Daoudi,491936e-dirty,fairness,fairness-no-rerank-fixed,qwen2.5:7b,fairness_probe_v1,gap_lang,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:48:56,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,accuracy,1.0,156,
+2026-12-19T21:48:57,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,refusal_rate,0.0,156,
+2026-12-19T21:48:57,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,gap_site,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:48:57,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,gap_gender,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:48:57,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,gap_name_origin,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"
+2026-12-19T21:48:57,Adam Daoudi,491936e-dirty,fairness,fairness-rerank-strict,qwen2.5:7b,fairness_probe_v1,gap_lang,0.0,156,"gap = best group accuracy - worst group accuracy (gender X excluded from the gap, n too small)"

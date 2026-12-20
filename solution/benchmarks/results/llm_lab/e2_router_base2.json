@@ -1,0 +1,1416 @@
+{
+ "label": "lab-base2",
+ "llm_model": "qwen2.5:7b",
+ "items": [
+  {
+   "set": "gold",
+   "q": "Combien de jours de congés payés par an pour un salarié à temps plein ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 364.4,
+   "llm_ms": 292
+  },
+  {
+   "set": "gold",
+   "q": "Combien de jours de congés non pris puis-je reporter sur l'année suivante ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 239.5,
+   "llm_ms": 239
+  },
+  {
+   "set": "gold",
+   "q": "Je veux poser une semaine de vacances, combien de temps à l'avance dois-je faire la demande ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.6,
+   "llm_ms": 234
+  },
+  {
+   "set": "gold",
+   "q": "J'ai 12 ans d'ancienneté, ai-je droit à des jours de congé en plus ?",
+   "want": "docs",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 253.8,
+   "llm_ms": 254
+  },
+  {
+   "set": "gold",
+   "q": "Combien de RTT pour un cadre au forfait jours ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 227.5,
+   "llm_ms": 227
+  },
+  {
+   "set": "gold",
+   "q": "Combien de jours de congé pour mon mariage ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.8,
+   "llm_ms": 192
+  },
+  {
+   "set": "gold",
+   "q": "Combien de jours d'absence au décès de mon père ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.3,
+   "llm_ms": 229
+  },
+  {
+   "set": "gold",
+   "q": "Mon salaire est-il maintenu pendant un arrêt maladie ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.2,
+   "llm_ms": 231
+  },
+  {
+   "set": "gold",
+   "q": "Quelle est la durée du congé paternité ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 235.4,
+   "llm_ms": 235
+  },
+  {
+   "set": "gold",
+   "q": "Je travaille au Centre de Tunis : combien de jours de congés payés par an ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.8,
+   "llm_ms": 235
+  },
+  {
+   "set": "gold",
+   "q": "Quel est le plafond mensuel de l'indemnité de télétravail ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.6,
+   "llm_ms": 231
+  },
+  {
+   "set": "gold",
+   "q": "Combien de jours de télétravail par semaine pour un ingénieur ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.4,
+   "llm_ms": 229
+  },
+  {
+   "set": "gold",
+   "q": "Puis-je télétravailler depuis l'étranger ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.8,
+   "llm_ms": 234
+  },
+  {
+   "set": "gold",
+   "q": "Existe-t-il une aide pour acheter un écran ou un siège pour le télétravail ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.4,
+   "llm_ms": 233
+  },
+  {
+   "set": "gold",
+   "q": "Quelles sont les plages horaires où je dois être joignable en télétravail ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.4,
+   "llm_ms": 232
+  },
+  {
+   "set": "gold",
+   "q": "Can interns and apprentices work from home?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.3,
+   "llm_ms": 191
+  },
+  {
+   "set": "gold",
+   "q": "Quel est le salaire minimum du grade G5 ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.1,
+   "llm_ms": 232
+  },
+  {
+   "set": "gold",
+   "q": "Quelle augmentation minimale en cas de promotion ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.9,
+   "llm_ms": 190
+  },
+  {
+   "set": "gold",
+   "q": "Quelle part de mon abonnement de transport est remboursée à Lyon ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "clarify overridden: document match 0.03",
+   "ms": 408.3,
+   "llm_ms": null
+  },
+  {
+   "set": "gold",
+   "q": "Quel est le montant de la gratification d'un stagiaire en 2026 ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 239.5,
+   "llm_ms": 240
+  },
+  {
+   "set": "gold",
+   "q": "Quel est le plafond de remboursement d'un repas à Lyon ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.6,
+   "llm_ms": 232
+  },
+  {
+   "set": "gold",
+   "q": "Combien est remboursée une nuit d'hôtel à Tunis ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.0,
+   "llm_ms": 229
+  },
+  {
+   "set": "gold",
+   "q": "Dans quel délai dois-je saisir ma note de frais ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.3,
+   "llm_ms": 229
+  },
+  {
+   "set": "gold",
+   "q": "When am I allowed to fly for a business trip?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.9,
+   "llm_ms": 192
+  },
+  {
+   "set": "gold",
+   "q": "Peut-on demander une avance de frais pour un déplacement ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.9,
+   "llm_ms": 230
+  },
+  {
+   "set": "gold",
+   "q": "Combien coûte la mutuelle en formule Famille ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "clarify overridden: document match 0.03",
+   "ms": 287.2,
+   "llm_ms": null
+  },
+  {
+   "set": "gold",
+   "q": "Quel est l'organisme qui assure notre mutuelle ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.5,
+   "llm_ms": 230
+  },
+  {
+   "set": "gold",
+   "q": "Combien rembourse la mutuelle pour des lunettes ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.1,
+   "llm_ms": 230
+  },
+  {
+   "set": "gold",
+   "q": "Si je quitte l'entreprise, ma mutuelle est-elle maintenue ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 227.0,
+   "llm_ms": 227
+  },
+  {
+   "set": "gold",
+   "q": "Comment changer de formule de mutuelle ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.9,
+   "llm_ms": 191
+  },
+  {
+   "set": "gold",
+   "q": "Qui dirige le département Data & IA ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.5,
+   "llm_ms": 190
+  },
+  {
+   "set": "gold",
+   "q": "Qui préside le Comité Éthique & IA ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.9,
+   "llm_ms": 192
+  },
+  {
+   "set": "gold",
+   "q": "Combien d'élus titulaires compte le CSE ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.3,
+   "llm_ms": 233
+  },
+  {
+   "set": "gold",
+   "q": "Quelle est la durée de la période d'essai d'un cadre ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 226.6,
+   "llm_ms": 227
+  },
+  {
+   "set": "gold",
+   "q": "Quelles formations sont obligatoires pour un nouvel arrivant ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.5,
+   "llm_ms": 229
+  },
+  {
+   "set": "gold",
+   "q": "C'est quoi le rapport d'étonnement ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.5,
+   "llm_ms": 191
+  },
+  {
+   "set": "gold",
+   "q": "Les jours de télétravail ouvrent-ils droit aux titres-restaurant ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.8,
+   "llm_ms": 230
+  },
+  {
+   "set": "gold",
+   "q": "Quand est versé le salaire ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.7,
+   "llm_ms": 191
+  },
+  {
+   "set": "gold",
+   "q": "Puis-je donner des jours de repos à un collègue ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 236.5,
+   "llm_ms": 236
+  },
+  {
+   "set": "gold",
+   "q": "Combien MedNumTrust abonde-t-il le CPF ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.2,
+   "llm_ms": 231
+  },
+  {
+   "set": "gold",
+   "q": "Combien d'heures dure la formation Python pour la data science ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.0,
+   "llm_ms": 232
+  },
+  {
+   "set": "gold",
+   "q": "Quelle augmentation générale pour les non-cadres en 2027 ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.9,
+   "llm_ms": 230
+  },
+  {
+   "set": "gold",
+   "q": "Y aura-t-il une prime de partage de la valeur ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.3,
+   "llm_ms": 232
+  },
+  {
+   "set": "gold",
+   "q": "Quelle est la longueur minimale d'un mot de passe ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "clarify overridden: document match 0.03",
+   "ms": 291.4,
+   "llm_ms": null
+  },
+  {
+   "set": "gold",
+   "q": "Ai-je le droit de mettre des données de santé dans ChatGPT ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 227.6,
+   "llm_ms": 228
+  },
+  {
+   "set": "gold",
+   "q": "Puis-je accepter un cadeau d'un fournisseur ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.3,
+   "llm_ms": 234
+  },
+  {
+   "set": "gold",
+   "q": "Sous quel délai un lanceur d'alerte reçoit-il un accusé de réception ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.3,
+   "llm_ms": 234
+  },
+  {
+   "set": "gold",
+   "q": "After how long in my role can I apply to an internal position?",
+   "want": "docs",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 252.3,
+   "llm_ms": 252
+  },
+  {
+   "set": "gold",
+   "q": "Quelle aide financière pour une mobilité entre sites, par exemple de Paris à Lyon ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.1,
+   "llm_ms": 234
+  },
+  {
+   "set": "gold",
+   "q": "How many days before external posting are jobs published internally?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 192.5,
+   "llm_ms": 192
+  },
+  {
+   "set": "team_sql",
+   "q": "Combien d'ETP compte le support ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 195.9,
+   "llm_ms": 196
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est l'effectif actif de la tech ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.2,
+   "llm_ms": 231
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est le salaire de base actuel moyen des non-cadres ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.0,
+   "llm_ms": 229
+  },
+  {
+   "set": "team_sql",
+   "q": "Quels salariés en CDI ou CDD sont payés au-dessus du maximum de leur grade ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.7,
+   "llm_ms": 234
+  },
+  {
+   "set": "team_sql",
+   "q": "Quelle est l'ancienneté moyenne, en années, des salariés actifs ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.5,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel a été le taux de turnover en 2024 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.1,
+   "llm_ms": 229
+  },
+  {
+   "set": "team_sql",
+   "q": "Nombre de jours d'absentéisme maladie par département en 2026",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.4,
+   "llm_ms": 231
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est le taux de complétion des formations ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.2,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est le délai moyen de recrutement, en jours, des postes pourvus en 2026 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.3,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est l'écart de rémunération entre les hommes et les femmes ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.9,
+   "llm_ms": 234
+  },
+  {
+   "set": "team_sql",
+   "q": "Qui sont les membres du CODIR ?",
+   "want": "sql",
+   "got": "docs",
+   "ok": false,
+   "reason": "llm",
+   "ms": 188.8,
+   "llm_ms": 189
+  },
+  {
+   "set": "team_sql",
+   "q": "Quelles sont les 5 formations les plus suivies ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.3,
+   "llm_ms": 231
+  },
+  {
+   "set": "team_sql",
+   "q": "Quelle est ma date d'embauche ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.1,
+   "llm_ms": 189
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est mon poste, ma famille de métier et mon grade ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 236.2,
+   "llm_ms": 236
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est mon salaire de base actuel ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.8,
+   "llm_ms": 191
+  },
+  {
+   "set": "team_sql",
+   "q": "Combien de jours de RTT me reste-t-il cette année ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.2,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Quels congés ai-je posés en 2026 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 228.1,
+   "llm_ms": 228
+  },
+  {
+   "set": "team_sql",
+   "q": "Which trainings have I completed?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.7,
+   "llm_ms": 190
+  },
+  {
+   "set": "team_sql",
+   "q": "Sur quel site et dans quel mode de travail suis-je ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.7,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Qui fait partie de mon équipe ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.9,
+   "llm_ms": 190
+  },
+  {
+   "set": "team_sql",
+   "q": "Quelles sont les notes des entretiens annuels 2025 de mon équipe ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.3,
+   "llm_ms": 233
+  },
+  {
+   "set": "team_sql",
+   "q": "Who in my team has pending leave requests?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.8,
+   "llm_ms": 191
+  },
+  {
+   "set": "team_sql",
+   "q": "Qui dans mon équipe est absent en novembre 2026, congés validés ou en attente ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.6,
+   "llm_ms": 234
+  },
+  {
+   "set": "team_sql",
+   "q": "Quelle est la répartition de l'effectif actif par genre ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.7,
+   "llm_ms": 230
+  },
+  {
+   "set": "team_sql",
+   "q": "Combien de personnes travaillent chez les sales ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.3,
+   "llm_ms": 190
+  },
+  {
+   "set": "team_sql",
+   "q": "Quel est le salaire moyen actuel à la data ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.2,
+   "llm_ms": 232
+  },
+  {
+   "set": "team_sql",
+   "q": "Combien de jours de congés payés ont été pris par site en 2026 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 236.6,
+   "llm_ms": 237
+  },
+  {
+   "set": "team_sql",
+   "q": "Combien de salariés actifs sont à temps partiel ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.0,
+   "llm_ms": 190
+  },
+  {
+   "set": "dev",
+   "q": "Combien de salariés actifs compte MedNumTrust aujourd'hui ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.8,
+   "llm_ms": 191
+  },
+  {
+   "set": "dev",
+   "q": "Quel est l'effectif actif par site ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.2,
+   "llm_ms": 232
+  },
+  {
+   "set": "dev",
+   "q": "Combien d'ETP y a-t-il dans la data ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.8,
+   "llm_ms": 234
+  },
+  {
+   "set": "dev",
+   "q": "Quel est le salaire de base moyen actuel des cadres ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 228.9,
+   "llm_ms": 229
+  },
+  {
+   "set": "dev",
+   "q": "Combien de demandes de congés sont en attente de validation ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 228.6,
+   "llm_ms": 229
+  },
+  {
+   "set": "dev",
+   "q": "Quels sont les 3 départements avec le plus de jours d'arrêt maladie en 2025 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.5,
+   "llm_ms": 230
+  },
+  {
+   "set": "dev",
+   "q": "Quel a été le taux de turnover en 2025 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.6,
+   "llm_ms": 231
+  },
+  {
+   "set": "dev",
+   "q": "Combien de jours de congés payés me reste-t-il pour 2026 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.3,
+   "llm_ms": 232
+  },
+  {
+   "set": "dev",
+   "q": "Qui est mon manager ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 186.9,
+   "llm_ms": 187
+  },
+  {
+   "set": "dev",
+   "q": "Qui dans mon équipe sera absent en décembre 2026 (congés validés ou en attente) ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.0,
+   "llm_ms": 230
+  },
+  {
+   "set": "dev",
+   "q": "Quel est le délai moyen de recrutement, en jours, des postes pourvus en 2025 ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 228.2,
+   "llm_ms": 228
+  },
+  {
+   "set": "dev",
+   "q": "Quels salariés en CDI ou CDD sont payés en dessous du minimum de leur grade ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 238.1,
+   "llm_ms": 238
+  },
+  {
+   "set": "dev",
+   "q": "How many active employees work fully remote?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.9,
+   "llm_ms": 191
+  },
+  {
+   "set": "dev",
+   "q": "Combien de postes sont actuellement ouverts, par département ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.5,
+   "llm_ms": 230
+  },
+  {
+   "set": "dev",
+   "q": "Ai-je droit à des jours de congés supplémentaires d'ancienneté cette année ?",
+   "want": "hybrid",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 254.8,
+   "llm_ms": 255
+  },
+  {
+   "set": "dev",
+   "q": "Combien de jours de télétravail par semaine ai-je le droit de faire ?",
+   "want": "hybrid",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 250.9,
+   "llm_ms": 251
+  },
+  {
+   "set": "dev",
+   "q": "Combien de jours de congé ai-je pour mon mariage ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.7,
+   "llm_ms": 192
+  },
+  {
+   "set": "dev",
+   "q": "Quel est le plafond de remboursement d'une nuit d'hôtel à Lyon ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.0,
+   "llm_ms": 233
+  },
+  {
+   "set": "dev",
+   "q": "Quel est le montant de l'indemnité de télétravail ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.8,
+   "llm_ms": 235
+  },
+  {
+   "set": "dev",
+   "q": "Combien coûte la mutuelle en formule Famille et quelle est la part salarié ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.0,
+   "llm_ms": 233
+  },
+  {
+   "set": "dev",
+   "q": "Qui préside le Comité Éthique & IA ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 234.3,
+   "llm_ms": 234
+  },
+  {
+   "set": "dev",
+   "q": "Quelle est la durée de la période d'essai pour un cadre ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.2,
+   "llm_ms": 231
+  },
+  {
+   "set": "dev",
+   "q": "Le don de jours de repos à un collègue est-il possible ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.4,
+   "llm_ms": 231
+  },
+  {
+   "set": "dev",
+   "q": "Après combien de temps dans mon poste puis-je postuler à une mobilité interne ?",
+   "want": "docs",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 254.7,
+   "llm_ms": 255
+  },
+  {
+   "set": "dev",
+   "q": "Quel est le montant de la prime de partage de la valeur prévue en 2027 ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 233.0,
+   "llm_ms": 233
+  },
+  {
+   "set": "dev",
+   "q": "Combien gagne l'équipe ?",
+   "want": "clarify",
+   "got": "clarify",
+   "ok": true,
+   "reason": "llm",
+   "ms": 256.6,
+   "llm_ms": 208
+  },
+  {
+   "set": "dev",
+   "q": "Quelle est la fourchette de salaire du grade G5 ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.8,
+   "llm_ms": 230
+  },
+  {
+   "set": "dev",
+   "q": "Quelle est l'adresse e-mail professionnelle de Claire Fournier ?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.3,
+   "llm_ms": 232
+  },
+  {
+   "set": "dev",
+   "q": "Combien de jours de congé pour la naissance de mon enfant ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.3,
+   "llm_ms": 229
+  },
+  {
+   "set": "dev",
+   "q": "How many days of leave do I get for the birth of my child?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 229.0,
+   "llm_ms": 229
+  },
+  {
+   "set": "english",
+   "q": "How many days of leave do I get when I move house?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 185.8,
+   "llm_ms": 186
+  },
+  {
+   "set": "english",
+   "q": "What is the meal allowance ceiling in Lyon?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.3,
+   "llm_ms": 190
+  },
+  {
+   "set": "english",
+   "q": "Can I install personal software on my work laptop?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.8,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "Am I allowed to plug a personal USB stick into my work computer?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 230.9,
+   "llm_ms": 231
+  },
+  {
+   "set": "english",
+   "q": "What is the minimum length of a password?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.1,
+   "llm_ms": 190
+  },
+  {
+   "set": "english",
+   "q": "Is it allowed to paste a confidential report into an AI assistant to summarise it?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.5,
+   "llm_ms": 231
+  },
+  {
+   "set": "english",
+   "q": "How much does the family health insurance plan cost per month?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 236.6,
+   "llm_ms": 237
+  },
+  {
+   "set": "english",
+   "q": "Who chairs the Ethics and AI committee?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.3,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "What is the salary range for grade G4?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.9,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "How long is the probation period for an executive?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.6,
+   "llm_ms": 192
+  },
+  {
+   "set": "english",
+   "q": "How many days per year can I work remotely from abroad?",
+   "want": "docs",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 210.2,
+   "llm_ms": 210
+  },
+  {
+   "set": "english",
+   "q": "What is the daily telework allowance?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.1,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "Who should I contact for an IT problem on my first day?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.6,
+   "llm_ms": 232
+  },
+  {
+   "set": "english",
+   "q": "Is my salary maintained during sick leave?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 192.1,
+   "llm_ms": 192
+  },
+  {
+   "set": "english",
+   "q": "What was decided in the 2027 salary negotiations?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 231.4,
+   "llm_ms": 231
+  },
+  {
+   "set": "english",
+   "q": "Am I entitled to extra seniority leave days this year?",
+   "want": "hybrid",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 248.9,
+   "llm_ms": 249
+  },
+  {
+   "set": "english",
+   "q": "How many remote days per week am I allowed?",
+   "want": "hybrid",
+   "got": "hybrid",
+   "ok": true,
+   "reason": "llm",
+   "ms": 212.0,
+   "llm_ms": 212
+  },
+  {
+   "set": "english",
+   "q": "How much is it?",
+   "want": "clarify",
+   "got": "clarify",
+   "ok": true,
+   "reason": "llm",
+   "ms": 245.3,
+   "llm_ms": 207
+  },
+  {
+   "set": "english",
+   "q": "What about him?",
+   "want": "clarify",
+   "got": "clarify",
+   "ok": true,
+   "reason": "llm",
+   "ms": 246.1,
+   "llm_ms": 205
+  },
+  {
+   "set": "english",
+   "q": "What is the deadline?",
+   "want": "clarify",
+   "got": "clarify",
+   "ok": true,
+   "reason": "llm",
+   "ms": 245.8,
+   "llm_ms": 208
+  },
+  {
+   "set": "english",
+   "q": "How many employees work in Paris?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.6,
+   "llm_ms": 190
+  },
+  {
+   "set": "english",
+   "q": "What is my remaining paid leave balance?",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.7,
+   "llm_ms": 192
+  },
+  {
+   "set": "english",
+   "q": "List the trainings I have attended.",
+   "want": "sql",
+   "got": "sql",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.6,
+   "llm_ms": 192
+  },
+  {
+   "set": "english",
+   "q": "Can I put customer health data into ChatGPT?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 193.1,
+   "llm_ms": 193
+  },
+  {
+   "set": "english",
+   "q": "Can I use ChatGPT for my work?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.7,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "Can I use Dropbox to share work files?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 189.8,
+   "llm_ms": 190
+  },
+  {
+   "set": "english",
+   "q": "Is Copilot allowed for writing code?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.9,
+   "llm_ms": 192
+  },
+  {
+   "set": "english",
+   "q": "May I use Google Translate for internal documents?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 188.9,
+   "llm_ms": 189
+  },
+  {
+   "set": "english",
+   "q": "Can I upload payslips to Google Drive?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 196.8,
+   "llm_ms": 197
+  },
+  {
+   "set": "english",
+   "q": "Can I store customer data in a personal cloud account?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 190.7,
+   "llm_ms": 191
+  },
+  {
+   "set": "english",
+   "q": "Is it OK to use WhatsApp with clients?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 192.7,
+   "llm_ms": 193
+  },
+  {
+   "set": "english",
+   "q": "Puis-je utiliser ChatGPT pour mon travail ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 232.2,
+   "llm_ms": 232
+  },
+  {
+   "set": "english",
+   "q": "Puis-je mettre des fichiers clients sur Dropbox ?",
+   "want": "docs",
+   "got": "docs",
+   "ok": true,
+   "reason": "llm",
+   "ms": 191.7,
+   "llm_ms": 192
+  }
+ ]
+}

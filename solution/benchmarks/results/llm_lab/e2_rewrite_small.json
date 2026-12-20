@@ -1,0 +1,935 @@
+{
+ "llm_model": "qwen2.5:1.5b",
+ "items": [
+  {
+   "part": "followup",
+   "id": "F01",
+   "q": "Et le plafond mensuel ?",
+   "rewritten": "Et le plafond mensuel ?",
+   "fired": true,
+   "ms": 305.2,
+   "ranks": {
+    "none": null,
+    "concat": 1,
+    "rewrite": null,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F02",
+   "q": "Et pour le mariage de mon enfant ?",
+   "rewritten": "Combien de jours de congé pour le mariage de mon enfant ?",
+   "fired": true,
+   "ms": 204.6,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F03",
+   "q": "Et à Lyon ?",
+   "rewritten": "Quel est le plafond de remboursement d'un repas à Lyon ?",
+   "fired": true,
+   "ms": 265.3,
+   "ranks": {
+    "none": 3,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F04",
+   "q": "Et à Tunis ?",
+   "rewritten": "Quel est le plafond d'une nuit d'hôtel à Tunis ?",
+   "fired": true,
+   "ms": 206.3,
+   "ranks": {
+    "none": 4,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F05",
+   "q": "Et pour le support client ?",
+   "rewritten": "Combien de jours de télétravail par semaine pour le support client ?",
+   "fired": true,
+   "ms": 236.9,
+   "ranks": {
+    "none": 2,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F06",
+   "q": "Et pour un CDD ?",
+   "rewritten": "Quelle est la durée de la période d'essai d'un CDD ?",
+   "fired": true,
+   "ms": 224.8,
+   "ranks": {
+    "none": 2,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F07",
+   "q": "Et la formule Famille ?",
+   "rewritten": "Combien coûte la formule Famille de la mutuelle ?",
+   "fired": true,
+   "ms": 240.4,
+   "ranks": {
+    "none": 2,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F08",
+   "q": "Et le maximum ?",
+   "rewritten": "Quel est le salaire maximum du grade G5 ?",
+   "fired": true,
+   "ms": 170.8,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F09",
+   "q": "Et les non-cadres ?",
+   "rewritten": "Combien de jours de RTT pour les non-cadres ?",
+   "fired": true,
+   "ms": 196.2,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F10",
+   "q": "Et pour plus de 3 jours ?",
+   "rewritten": "Quel délai de prévenance pour poser plus de 3 jours de congé ?",
+   "fired": true,
+   "ms": 265.7,
+   "ranks": {
+    "none": 6,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F11",
+   "q": "Et en cas de naissances multiples ?",
+   "rewritten": "Combien de jours dure le congé paternité en cas de naissances multiples ?",
+   "fired": true,
+   "ms": 260.5,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F12",
+   "q": "Et pour le dentaire ?",
+   "rewritten": "Et pour le dentaire ?",
+   "fired": true,
+   "ms": 209.2,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F13",
+   "q": "Combien de jours par an ?",
+   "rewritten": "Combien de jours par an ?",
+   "fired": true,
+   "ms": 147.5,
+   "ranks": {
+    "none": 10,
+    "concat": 1,
+    "rewrite": 10,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F14",
+   "q": "Et pour un problème de matériel ?",
+   "rewritten": "Qui contacter pour un problème de matériel ?",
+   "fired": true,
+   "ms": 162.6,
+   "ranks": {
+    "none": 5,
+    "concat": 2,
+    "rewrite": 2,
+    "oracle": 3
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F15",
+   "q": "Et celle sur le phishing ?",
+   "rewritten": "Combien d'heures dure la formation sur le phishing ?",
+   "fired": true,
+   "ms": 204.6,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 2,
+    "oracle": 2
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F16",
+   "q": "Dans quel délai faut-il la demander ?",
+   "rewritten": "Quel délai faut-il demander pour l'allocation d'équipement pour le télétravail ?",
+   "fired": true,
+   "ms": 278.1,
+   "ranks": {
+    "none": null,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 2
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F17",
+   "q": "Et à Tunis ?",
+   "rewritten": "Combien de jours de congés payés par an en Tunisie ?",
+   "fired": true,
+   "ms": 217.6,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F18",
+   "q": "Et pour les transports ?",
+   "rewritten": "Et pour les transports ?",
+   "fired": true,
+   "ms": 180.0,
+   "ranks": {
+    "none": 4,
+    "concat": 2,
+    "rewrite": 4,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F19",
+   "q": "Et en cas d'invalidité ?",
+   "rewritten": "Et en cas d'invalidité ?",
+   "fired": true,
+   "ms": 188.8,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1,
+    "oracle": 1
+   }
+  },
+  {
+   "part": "followup",
+   "id": "F20",
+   "q": "And for my wedding?",
+   "rewritten": "And for my wedding?",
+   "fired": true,
+   "ms": 131.7,
+   "ranks": {
+    "none": 2,
+    "concat": 2,
+    "rewrite": 2,
+    "oracle": 2
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R01",
+   "q": "Combien de jours de congés payés par an pour un salarié à temps plein ?",
+   "rewritten": "Combien de jours de congés payés par an pour un salarié à temps plein ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R02",
+   "q": "Combien de jours de congés non pris puis-je reporter sur l'année suivante ?",
+   "rewritten": "Combien de jours de congés non pris puis-je reporter sur l'année suivante ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R03",
+   "q": "Je veux poser une semaine de vacances, combien de temps à l'avance dois-je faire la demande ?",
+   "rewritten": "Je veux poser une semaine de vacances, combien de temps à l'avance dois-je faire la demande ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 4,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R04",
+   "q": "J'ai 12 ans d'ancienneté, ai-je droit à des jours de congé en plus ?",
+   "rewritten": "J'ai 12 ans d'ancienneté, ai-je droit à des jours de congé en plus ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R05",
+   "q": "Combien de RTT pour un cadre au forfait jours ?",
+   "rewritten": "Combien de RTT pour un cadre au forfait jours ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R06",
+   "q": "Combien de jours de congé pour mon mariage ?",
+   "rewritten": "Combien de jours de congé pour mon mariage ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R07",
+   "q": "Combien de jours d'absence au décès de mon père ?",
+   "rewritten": "Combien de jours d'absence au décès de mon père ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R08",
+   "q": "Mon salaire est-il maintenu pendant un arrêt maladie ?",
+   "rewritten": "Mon salaire est-il maintenu pendant un arrêt maladie ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R09",
+   "q": "Quelle est la durée du congé paternité ?",
+   "rewritten": "Quelle est la durée du congé paternité ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R10",
+   "q": "Je travaille au Centre de Tunis : combien de jours de congés payés par an ?",
+   "rewritten": "Je travaille au Centre de Tunis : combien de jours de congés payés par an ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R11",
+   "q": "Quel est le plafond mensuel de l'indemnité de télétravail ?",
+   "rewritten": "Quel est le plafond mensuel de l'indemnité de télétravail ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R12",
+   "q": "Combien de jours de télétravail par semaine pour un ingénieur ?",
+   "rewritten": "Combien de jours de télétravail par semaine pour un ingénieur ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R13",
+   "q": "Puis-je télétravailler depuis l'étranger ?",
+   "rewritten": "Puis-je télétravailler depuis l'étranger ?",
+   "fired": true,
+   "ms": 221.0,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R14",
+   "q": "Existe-t-il une aide pour acheter un écran ou un siège pour le télétravail ?",
+   "rewritten": "Existe-t-il une aide pour acheter un écran ou un siège pour le télétravail ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R15",
+   "q": "Quelles sont les plages horaires où je dois être joignable en télétravail ?",
+   "rewritten": "Quelles sont les plages horaires où je dois être joignable en télétravail ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R16",
+   "q": "Can interns and apprentices work from home?",
+   "rewritten": "Can interns and apprentices work from home?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 2,
+    "concat": 2,
+    "rewrite": 2
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R17",
+   "q": "Quel est le salaire minimum du grade G5 ?",
+   "rewritten": "Quel est le salaire minimum du grade G5 ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R18",
+   "q": "Quelle augmentation minimale en cas de promotion ?",
+   "rewritten": "Quelle augmentation minimale en cas de promotion ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 4,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R19",
+   "q": "Quelle part de mon abonnement de transport est remboursée à Lyon ?",
+   "rewritten": "Quelle part de mon abonnement de transport est remboursée à Lyon ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R20",
+   "q": "Quel est le montant de la gratification d'un stagiaire en 2026 ?",
+   "rewritten": "Quel est le montant de la gratification d'un stagiaire en 2026 ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R21",
+   "q": "Quel est le plafond de remboursement d'un repas à Lyon ?",
+   "rewritten": "Quel est le plafond de remboursement d'un repas à Lyon ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R22",
+   "q": "Combien est remboursée une nuit d'hôtel à Tunis ?",
+   "rewritten": "Combien est remboursée une nuit d'hôtel à Tunis ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R23",
+   "q": "Dans quel délai dois-je saisir ma note de frais ?",
+   "rewritten": "Dans quel délai dois-je saisir ma note de frais ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R24",
+   "q": "When am I allowed to fly for a business trip?",
+   "rewritten": "When am I allowed to fly for a business trip?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 3,
+    "concat": 6,
+    "rewrite": 3
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R25",
+   "q": "Peut-on demander une avance de frais pour un déplacement ?",
+   "rewritten": "Peut-on demander une avance de frais pour un déplacement ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R26",
+   "q": "Combien coûte la mutuelle en formule Famille ?",
+   "rewritten": "Combien coûte la mutuelle en formule Famille ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R27",
+   "q": "Quel est l'organisme qui assure notre mutuelle ?",
+   "rewritten": "Quel est l'organisme qui assure notre mutuelle ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 4,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R28",
+   "q": "Combien rembourse la mutuelle pour des lunettes ?",
+   "rewritten": "Combien rembourse la mutuelle pour des lunettes ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 4,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R29",
+   "q": "Si je quitte l'entreprise, ma mutuelle est-elle maintenue ?",
+   "rewritten": "Si je quitte l'entreprise, ma mutuelle est-elle maintenue ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 5,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R30",
+   "q": "Comment changer de formule de mutuelle ?",
+   "rewritten": "Comment changer de formule de mutuelle ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R31",
+   "q": "Qui dirige le département Data & IA ?",
+   "rewritten": "Qui dirige le département Data & IA ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R32",
+   "q": "Qui préside le Comité Éthique & IA ?",
+   "rewritten": "Qui préside le Comité Éthique & IA ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R33",
+   "q": "Combien d'élus titulaires compte le CSE ?",
+   "rewritten": "Combien d'élus titulaires compte le CSE ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 6,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R34",
+   "q": "Quelle est la durée de la période d'essai d'un cadre ?",
+   "rewritten": "Quelle est la durée de la période d'essai d'un cadre ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R35",
+   "q": "Quelles formations sont obligatoires pour un nouvel arrivant ?",
+   "rewritten": "Quelles formations sont obligatoires pour un nouvel arrivant ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R36",
+   "q": "C'est quoi le rapport d'étonnement ?",
+   "rewritten": "C'est quoi le rapport d'étonnement ?",
+   "fired": true,
+   "ms": 189.4,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R37",
+   "q": "Les jours de télétravail ouvrent-ils droit aux titres-restaurant ?",
+   "rewritten": "Les jours de télétravail ouvrent-ils droit aux titres-restaurant ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R38",
+   "q": "Quand est versé le salaire ?",
+   "rewritten": "Quand est versé le salaire ?",
+   "fired": true,
+   "ms": 155.3,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R39",
+   "q": "Puis-je donner des jours de repos à un collègue ?",
+   "rewritten": "Puis-je donner des jours de repos à un collègue ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R40",
+   "q": "Combien MedNumTrust abonde-t-il le CPF ?",
+   "rewritten": "Combien MedNumTrust abonde-t-il le CPF ?",
+   "fired": true,
+   "ms": 199.9,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R41",
+   "q": "Combien d'heures dure la formation Python pour la data science ?",
+   "rewritten": "Combien d'heures dure la formation Python pour la data science ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R42",
+   "q": "Quelle augmentation générale pour les non-cadres en 2027 ?",
+   "rewritten": "Quelle augmentation générale pour les non-cadres en 2027 ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R43",
+   "q": "Y aura-t-il une prime de partage de la valeur ?",
+   "rewritten": "Y aura-t-il une prime de partage de la valeur ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R44",
+   "q": "Quelle est la longueur minimale d'un mot de passe ?",
+   "rewritten": "Quelle est la longueur minimale d'un mot de passe ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 2,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R45",
+   "q": "Ai-je le droit de mettre des données de santé dans ChatGPT ?",
+   "rewritten": "Ai-je le droit de mettre des données de santé dans ChatGPT ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 4,
+    "concat": null,
+    "rewrite": 4
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R46",
+   "q": "Puis-je accepter un cadeau d'un fournisseur ?",
+   "rewritten": "Puis-je accepter un cadeau d'un fournisseur ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R47",
+   "q": "Sous quel délai un lanceur d'alerte reçoit-il un accusé de réception ?",
+   "rewritten": "Sous quel délai un lanceur d'alerte reçoit-il un accusé de réception ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R48",
+   "q": "After how long in my role can I apply to an internal position?",
+   "rewritten": "After how long in my role can I apply to an internal position?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R49",
+   "q": "Quelle aide financière pour une mobilité entre sites, par exemple de Paris à Lyon ?",
+   "rewritten": "Quelle aide financière pour une mobilité entre sites, par exemple de Paris à Lyon ?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 3,
+    "rewrite": 1
+   }
+  },
+  {
+   "part": "topic_change",
+   "id": "R50",
+   "q": "How many days before external posting are jobs published internally?",
+   "rewritten": "How many days before external posting are jobs published internally?",
+   "fired": false,
+   "ms": null,
+   "ranks": {
+    "none": 1,
+    "concat": 1,
+    "rewrite": 1
+   }
+  }
+ ]
+}

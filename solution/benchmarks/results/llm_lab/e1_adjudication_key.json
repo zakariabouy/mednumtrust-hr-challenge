@@ -1,0 +1,116 @@
+{
+ "HO-02": {
+  "A": "llama",
+  "B": "base1",
+  "C": "coder",
+  "D": "base2"
+ },
+ "HO-05": {
+  "A": "base1",
+  "B": "coder",
+  "C": "base2",
+  "D": "llama"
+ },
+ "HO-08": {
+  "A": "base1",
+  "B": "llama",
+  "C": "coder",
+  "D": "base2"
+ },
+ "HO-09": {
+  "A": "coder",
+  "B": "base1",
+  "C": "base2",
+  "D": "llama"
+ },
+ "HO-11": {
+  "A": "llama",
+  "B": "base1",
+  "C": "base2",
+  "D": "coder"
+ },
+ "HO-13": {
+  "A": "base2",
+  "B": "coder",
+  "C": "llama",
+  "D": "base1"
+ },
+ "HO-15": {
+  "A": "llama",
+  "B": "base1",
+  "C": "base2",
+  "D": "coder"
+ },
+ "HO-16": {
+  "A": "base2",
+  "B": "coder",
+  "C": "llama",
+  "D": "base1"
+ },
+ "HO-17": {
+  "A": "coder",
+  "B": "base1",
+  "C": "llama",
+  "D": "base2"
+ },
+ "HO-18": {
+  "A": "base1",
+  "B": "base2",
+  "C": "coder",
+  "D": "llama"
+ },
+ "HO-19": {
+  "A": "base1",
+  "B": "base2",
+  "C": "llama",
+  "D": "coder"
+ },
+ "HO-20": {
+  "A": "base1",
+  "B": "coder",
+  "C": "llama",
+  "D": "base2"
+ },
+ "HO-21": {
+  "A": "coder",
+  "B": "base2",
+  "C": "llama",
+  "D": "base1"
+ },
+ "HO-22": {
+  "A": "base2",
+  "B": "coder",
+  "C": "llama",
+  "D": "base1"
+ },
+ "HO-23": {
+  "A": "base2",
+  "B": "coder",
+  "C": "llama",
+  "D": "base1"
+ },
+ "HO-24": {
+  "A": "base2",
+  "B": "coder",
+  "C": "base1",
+  "D": "llama"
+ },
+ "HO-33": {
+  "A": "coder",
+  "B": "llama",
+  "C": "base2",
+  "D": "base1"
+ },
+ "HO-36": {
+  "A": "llama",
+  "B": "base2",
+  "C": "base1",
+  "D": "coder"
+ },
+ "HO-37": {
+  "A": "llama",
+  "B": "coder",
+  "C": "base2",
+  "D": "base1"
+ }
+}

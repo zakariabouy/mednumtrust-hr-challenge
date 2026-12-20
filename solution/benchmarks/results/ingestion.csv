@@ -1,0 +1,26 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T18:00:27,Adam Daoudi,65c93e6,ingestion,html_cleaning,html_extract,sharepoint-16docs,boilerplate_removed_mean,0.4697,9,"share of page text removed (menus, banner, scripts, footer)"
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,pdf_cleaning,pdf_extract,sharepoint-16docs,header_footer_invisible_removed_chars,1528,11,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,pdf_cleaning,pdf_extract,sharepoint-16docs,seconds_per_page_mean,0.086,7,"includes cached VLM; text PDF ~0.1 s/page, VLM ~15 s/page uncached"
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,injection,sanitize,sharepoint-16docs,payloads_removed,3,3,"3/3 known payloads, 0 false positives on corpus"
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,tables,pdf_extract+html_extract+vlm,sharepoint-16docs,tables_extracted,9,,"{""text_layer"": 8, ""vision"": 1}"
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_fixed,bge-m3-tokenizer,sharepoint-16docs,chunks,31,31,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_fixed,bge-m3-tokenizer,sharepoint-16docs,tokens_mean,228.2,31,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_fixed,bge-m3-tokenizer,sharepoint-16docs,tokens_max,301,31,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_fixed,bge-m3-tokenizer,sharepoint-16docs,over_512,0,31,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_structure,bge-m3-tokenizer,sharepoint-16docs,chunks,65,65,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_structure,bge-m3-tokenizer,sharepoint-16docs,tokens_mean,90.7,65,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_structure,bge-m3-tokenizer,sharepoint-16docs,tokens_max,465,65,
+2026-12-19T18:00:27,Adam Daoudi,65c93e6-dirty,ingestion,chunking_structure,bge-m3-tokenizer,sharepoint-16docs,over_512,0,65,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_tesseract,tesseract-5-fra,scan_reference_2_pages,cer_strict,0.0897,1706,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_tesseract,tesseract-5-fra,scan_reference_2_pages,wer_strict,0.1111,306,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_tesseract,tesseract-5-fra,scan_reference_2_pages,cer_folded,0.0897,1706,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_tesseract,tesseract-5-fra,scan_reference_2_pages,wer_folded,0.1111,306,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_vlm,qwen2.5vl:7b,scan_reference_2_pages,cer_strict,0.0217,1706,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_vlm,qwen2.5vl:7b,scan_reference_2_pages,wer_strict,0.1111,306,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_vlm,qwen2.5vl:7b,scan_reference_2_pages,cer_folded,0.0023,1706,
+2026-12-19T20:35:22,Adam Daoudi,1cb8017-dirty,ingestion,ocr_vlm,qwen2.5vl:7b,scan_reference_2_pages,wer_folded,0.0131,306,
+2026-12-19T20:36:13,Adam Daoudi,1cb8017-dirty,ingestion,tables_text_layer,pymupdf.find_tables,table_reference_9,cell_accuracy,1.0,230,
+2026-12-19T20:36:13,Adam Daoudi,1cb8017-dirty,ingestion,tables_vision,qwen2.5vl:7b,table_reference_9,cell_accuracy,0.9375,16,
+2026-12-19T20:36:13,Adam Daoudi,1cb8017-dirty,ingestion,tables,pymupdf+qwen2.5vl,table_reference_9,cell_accuracy,0.9959,246,
+2026-12-19T20:36:13,Adam Daoudi,1cb8017-dirty,ingestion,tables,pymupdf+qwen2.5vl,table_reference_9,table_coverage,1.0,9,

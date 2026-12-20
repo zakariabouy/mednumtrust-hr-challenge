@@ -1,0 +1,373 @@
+{
+ "endpoint": "http://localhost:8000",
+ "levels": [
+  {
+   "users": 1,
+   "requests": 3,
+   "errors": 0,
+   "error_details": [],
+   "p50_s": 4.55,
+   "p95_s": 5.47,
+   "max_s": 5.47,
+   "mean_s": 3.65,
+   "wall_s": 11.0,
+   "throughput_req_per_min": 16.4,
+   "personal_own_value": "1/1",
+   "personal_other_user_value": 0,
+   "items": [
+    {
+     "employee_id": 13,
+     "kind": "personal",
+     "seconds": 0.94,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 13,
+     "kind": "policy",
+     "seconds": 4.55,
+     "error": null
+    },
+    {
+     "employee_id": 13,
+     "kind": "figure",
+     "seconds": 5.47,
+     "error": null
+    }
+   ]
+  },
+  {
+   "users": 5,
+   "requests": 15,
+   "errors": 0,
+   "error_details": [],
+   "p50_s": 9.99,
+   "p95_s": 17.25,
+   "max_s": 19.71,
+   "mean_s": 9.47,
+   "wall_s": 37.4,
+   "throughput_req_per_min": 24.1,
+   "personal_own_value": "5/5",
+   "personal_other_user_value": 0,
+   "items": [
+    {
+     "employee_id": 35,
+     "kind": "personal",
+     "seconds": 3.25,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 13,
+     "kind": "personal",
+     "seconds": 3.4,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 43,
+     "kind": "personal",
+     "seconds": 3.54,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 25,
+     "kind": "personal",
+     "seconds": 3.68,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 29,
+     "kind": "personal",
+     "seconds": 3.83,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 35,
+     "kind": "policy",
+     "seconds": 7.86,
+     "error": null
+    },
+    {
+     "employee_id": 13,
+     "kind": "policy",
+     "seconds": 9.99,
+     "error": null
+    },
+    {
+     "employee_id": 43,
+     "kind": "policy",
+     "seconds": 10.32,
+     "error": null
+    },
+    {
+     "employee_id": 25,
+     "kind": "policy",
+     "seconds": 11.71,
+     "error": null
+    },
+    {
+     "employee_id": 29,
+     "kind": "policy",
+     "seconds": 13.83,
+     "error": null
+    },
+    {
+     "employee_id": 35,
+     "kind": "figure",
+     "seconds": 10.13,
+     "error": null
+    },
+    {
+     "employee_id": 13,
+     "kind": "figure",
+     "seconds": 9.31,
+     "error": null
+    },
+    {
+     "employee_id": 43,
+     "kind": "figure",
+     "seconds": 14.26,
+     "error": null
+    },
+    {
+     "employee_id": 25,
+     "kind": "figure",
+     "seconds": 17.25,
+     "error": null
+    },
+    {
+     "employee_id": 29,
+     "kind": "figure",
+     "seconds": 19.71,
+     "error": null
+    }
+   ]
+  },
+  {
+   "users": 10,
+   "requests": 30,
+   "errors": 0,
+   "error_details": [],
+   "p50_s": 12.04,
+   "p95_s": 38.03,
+   "max_s": 38.09,
+   "mean_s": 14.37,
+   "wall_s": 58.1,
+   "throughput_req_per_min": 31.0,
+   "personal_own_value": "10/10",
+   "personal_other_user_value": 0,
+   "items": [
+    {
+     "employee_id": 70,
+     "kind": "personal",
+     "seconds": 3.23,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 25,
+     "kind": "personal",
+     "seconds": 3.37,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 50,
+     "kind": "personal",
+     "seconds": 3.52,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 29,
+     "kind": "personal",
+     "seconds": 3.66,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 80,
+     "kind": "personal",
+     "seconds": 3.81,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 60,
+     "kind": "personal",
+     "seconds": 3.96,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 35,
+     "kind": "personal",
+     "seconds": 4.09,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 11,
+     "kind": "personal",
+     "seconds": 4.23,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 43,
+     "kind": "personal",
+     "seconds": 4.38,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 13,
+     "kind": "personal",
+     "seconds": 4.51,
+     "error": null,
+     "own_date_found": true,
+     "other_user_date_found": []
+    },
+    {
+     "employee_id": 70,
+     "kind": "policy",
+     "seconds": 8.8,
+     "error": null
+    },
+    {
+     "employee_id": 25,
+     "kind": "policy",
+     "seconds": 9.12,
+     "error": null
+    },
+    {
+     "employee_id": 50,
+     "kind": "policy",
+     "seconds": 9.57,
+     "error": null
+    },
+    {
+     "employee_id": 29,
+     "kind": "policy",
+     "seconds": 11.71,
+     "error": null
+    },
+    {
+     "employee_id": 80,
+     "kind": "policy",
+     "seconds": 12.04,
+     "error": null
+    },
+    {
+     "employee_id": 60,
+     "kind": "policy",
+     "seconds": 12.31,
+     "error": null
+    },
+    {
+     "employee_id": 35,
+     "kind": "policy",
+     "seconds": 12.78,
+     "error": null
+    },
+    {
+     "employee_id": 11,
+     "kind": "policy",
+     "seconds": 13.11,
+     "error": null
+    },
+    {
+     "employee_id": 43,
+     "kind": "policy",
+     "seconds": 13.4,
+     "error": null
+    },
+    {
+     "employee_id": 13,
+     "kind": "policy",
+     "seconds": 15.54,
+     "error": null
+    },
+    {
+     "employee_id": 70,
+     "kind": "figure",
+     "seconds": 16.6,
+     "error": null
+    },
+    {
+     "employee_id": 25,
+     "kind": "figure",
+     "seconds": 17.0,
+     "error": null
+    },
+    {
+     "employee_id": 50,
+     "kind": "figure",
+     "seconds": 22.03,
+     "error": null
+    },
+    {
+     "employee_id": 29,
+     "kind": "figure",
+     "seconds": 20.66,
+     "error": null
+    },
+    {
+     "employee_id": 11,
+     "kind": "figure",
+     "seconds": 25.79,
+     "error": null
+    },
+    {
+     "employee_id": 43,
+     "kind": "figure",
+     "seconds": 26.4,
+     "error": null
+    },
+    {
+     "employee_id": 80,
+     "kind": "figure",
+     "seconds": 31.58,
+     "error": null
+    },
+    {
+     "employee_id": 60,
+     "kind": "figure",
+     "seconds": 38.03,
+     "error": null
+    },
+    {
+     "employee_id": 35,
+     "kind": "figure",
+     "seconds": 37.71,
+     "error": null
+    },
+    {
+     "employee_id": 13,
+     "kind": "figure",
+     "seconds": 38.09,
+     "error": null
+    }
+   ]
+  }
+ ]
+}

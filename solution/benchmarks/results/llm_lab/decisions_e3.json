@@ -1,0 +1,59 @@
+{
+ "gate": {
+  "n": 70,
+  "mrr_none": 0.9417,
+  "mrr_rerank": 0.9786,
+  "hit1_none": 63,
+  "hit1_rerank": 67,
+  "primary_mrr_bootstrap": {
+   "diff": 0.036904761904761996,
+   "ci_low": 0.0071428571428572285,
+   "ci_high": 0.0726190476190477,
+   "p": 0.0102,
+   "base_stat": 0.9416666666666665,
+   "cand_stat": 0.9785714285714285
+  },
+  "hit1_mcnemar": {
+   "n": 70,
+   "base": 63,
+   "cand": 67,
+   "b_base_only": 0,
+   "c_cand_only": 4,
+   "p": 0.125
+  },
+  "room_none_misses_rank1": 7,
+  "significant": true,
+  "device_note": "reranker on the default device (quality only; CPU latency is measured only if the gate passes)",
+  "signflip_mrr": {
+   "nonzero": 5,
+   "p": 0.0625
+  }
+ },
+ "onnx": {
+  "n": 70,
+  "torch_cpu_ms_p50": 1909.05,
+  "torch_cpu_ms_p95": 2865.0,
+  "torch_mrr": 0.9786,
+  "fp32": {
+   "top1_agreement": 1.0,
+   "max_abs_score_diff": 0.0,
+   "mrr": 0.9786,
+   "cpu_ms_p50": 2678.2,
+   "cpu_ms_p95": 3879.4,
+   "model_mb": 2168.4
+  },
+  "int8": {
+   "top1_agreement": 0.9857,
+   "max_abs_score_diff": 0.1255,
+   "mrr": 0.9857,
+   "cpu_ms_p50": 2381.1,
+   "cpu_ms_p95": 3430.4,
+   "model_mb": 544.6
+  }
+ },
+ "guards_int8": {
+  "agreement_98": true,
+  "cpu_p95_1s": false
+ },
+ "decision": "keep the reranker optional (GPU or MPS only): int8 ONNX fails cpu_p95_1s"
+}

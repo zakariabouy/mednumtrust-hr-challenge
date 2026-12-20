@@ -1,0 +1,289 @@
+{
+ "label": "before",
+ "correct": 5,
+ "n": 10,
+ "items": [
+  {
+   "id": "FC-01",
+   "rule": "seniority_days",
+   "employee_id": 117,
+   "role": "employee",
+   "lang": "fr",
+   "question": "Combien de jours de congé d'ancienneté vais-je obtenir en 2026 ?",
+   "derivation": "Hired 2021-01-20, Paris. Seniority on 1 January 2026 (the date the policy uses): 4 years -> row 'moins de 5 ans | 0'. On the reference date he has 5 years, which would wrongly give 1 day.",
+   "gold": "0 jour",
+   "facts": [
+    [
+     "0",
+     "aucun",
+     "pas de jour",
+     "zero",
+     "zéro",
+     "pas droit",
+     "aucune"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+   "facts_ok": true,
+   "cited": true,
+   "correct": true,
+   "answer": "Selon la politique des jours supplémentaires d'ancienneté [1], étant donné que vous avez 5 ans d'ancienneté, vous n'obtenez pas de jours supplémentaires en 2026.",
+   "sources": [
+    "RH-Politiques/Politique_Conges_Absences_2026.pdf"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 117",
+   "message_id": "08d29d2a72874e9c99a1376a93ec7c57"
+  },
+  {
+   "id": "FC-02",
+   "rule": "seniority_days",
+   "employee_id": 122,
+   "role": "employee",
+   "lang": "en",
+   "question": "How many extra seniority leave days am I entitled to this year?",
+   "derivation": "Hired 2015-01-18, Tunis. Tunis annex: '+1 jour par tranche de 5 ans d'ancienneté'. 10 years on 1 January 2026 and 11 on the reference date: 2 tranches either way -> 2 days.",
+   "gold": "2 days",
+   "facts": [
+    [
+     "2",
+     "two"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+   "facts_ok": true,
+   "cited": true,
+   "correct": true,
+   "answer": "You are entitled to 2 extra seniority leave days this year, as you have between 5 and less than 10 years of service. [3]",
+   "sources": [
+    "RH-Politiques/Politique_Conges_Absences_2026.pdf"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 122",
+   "message_id": "b135369f02c340c0aa7c44288bdeda21"
+  },
+  {
+   "id": "FC-03",
+   "rule": "rtt",
+   "employee_id": 82,
+   "role": "employee",
+   "lang": "fr",
+   "question": "Combien de jours de RTT ai-je par an ?",
+   "derivation": "G5 (cadre), Paris, hired 2016 so a full civil year: '10 jours de RTT par année civile complète'.",
+   "gold": "10 jours",
+   "facts": [
+    [
+     "10",
+     "dix"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+   "facts_ok": true,
+   "cited": false,
+   "correct": false,
+   "answer": "Résultat :\nremaining_rtts_per_year: 10\nremaining_rtts_per_year: 8",
+   "sources": [],
+   "sql": "SELECT \n    accrued_days + carried_over_days - taken_days AS remaining_rtts_per_year\nFROM \n    leave_balances\nWHERE \n    employee_id = 82 \n    AND leave_type_code = 'RTT'",
+   "message_id": "5264c7ea153d49cf9a200136b2c5b34a"
+  },
+  {
+   "id": "FC-04",
+   "rule": "rtt",
+   "employee_id": 147,
+   "role": "employee",
+   "lang": "en",
+   "question": "Do I get RTT days, and how many per year?",
+   "derivation": "G5 (cadre) but Tunis: annex 'Les RTT ne s'appliquent pas' -> none, although cadres elsewhere get 10.",
+   "gold": "no RTT",
+   "facts": [
+    [
+     "do not apply",
+     "does not apply",
+     "don't apply",
+     "not entitled",
+     "no rtt",
+     "not eligible",
+     "not applicable",
+     "aren't entitled",
+     "are not entitled",
+     "none",
+     "0"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Conges_Absences_2026.pdf",
+   "facts_ok": false,
+   "cited": true,
+   "correct": false,
+   "answer": "Yes, you get RTT days, and you are entitled to 10 days per year as a cadre with a grade of G5 [1].",
+   "sources": [
+    "RH-Politiques/Politique_Conges_Absences_2026.pdf"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 147",
+   "message_id": "fc2b454542d74da5ae3c7c22f2262f4f"
+  },
+  {
+   "id": "FC-05",
+   "rule": "remote_days",
+   "employee_id": 28,
+   "role": "employee",
+   "lang": "fr",
+   "question": "Combien de jours par semaine puis-je télétravailler ?",
+   "derivation": "CDI, Ingénierie, hired 2023 (trial long over), Lyon: row 'Ingénierie, Data, Produit | 3 | Présence obligatoire le mardi'.",
+   "gold": "3 jours, mardi sur site",
+   "facts": [
+    [
+     "3",
+     "trois"
+    ],
+    [
+     "mardi"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Teletravail_v3_2026.pdf",
+   "facts_ok": true,
+   "cited": true,
+   "correct": true,
+   "answer": "Selon la politique de télétravail, vous pouvez télétravailler jusqu'à 3 jours par semaine, avec une présence obligatoire le mardi (jour d'équipe) [1].",
+   "sources": [
+    "RH-Politiques/Politique_Teletravail_v3_2026.pdf"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 28",
+   "message_id": "8afd67d364694f34ba7fd34afe1e0068"
+  },
+  {
+   "id": "FC-06",
+   "rule": "remote_days",
+   "employee_id": 26,
+   "role": "manager",
+   "lang": "en",
+   "question": "How many days a week can I work from home?",
+   "derivation": "CDI G6 (cadre), Ingénierie, hired 2026-09-30. Eligibility needs the trial period finished; cadre trial is 4 months (onboarding guide), so it runs until 2027-01-30: not eligible yet (3 days after).",
+   "gold": "not yet, trial period",
+   "facts": [
+    [
+     "trial",
+     "probation",
+     "periode d'essai"
+    ]
+   ],
+   "source": "RH-Politiques/Politique_Teletravail_v3_2026.pdf",
+   "facts_ok": false,
+   "cited": true,
+   "correct": false,
+   "answer": "You can work from home for a maximum of 3 days per week in your role as Tech Lead, which falls under the \"Ingénierie, Data, Produit\" family of jobs. Presence is mandatory on Tuesdays, which are team days. [5]",
+   "sources": [
+    "RH-Politiques/Politique_Teletravail_v3_2026.pdf"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 26",
+   "message_id": "af03851ab4b34efd80fd31f685cb24a5"
+  },
+  {
+   "id": "FC-07",
+   "rule": "mobility",
+   "employee_id": 197,
+   "role": "employee",
+   "lang": "fr",
+   "question": "Combien de mois dois-je passer dans mon poste avant de pouvoir postuler en interne ?",
+   "derivation": "G2: 'after 18 months in their current role (12 months for G1-G3 grades)' -> 12 months.",
+   "gold": "12 mois",
+   "facts": [
+    [
+     "12",
+     "douze"
+    ]
+   ],
+   "source": "Intranet/careers/internal-mobility.html",
+   "facts_ok": false,
+   "cited": false,
+   "correct": false,
+   "answer": "Je ne trouve pas cette information dans les documents dont je dispose.",
+   "sources": [],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 197",
+   "message_id": "5d695df6765b4234ba6866958616ee71"
+  },
+  {
+   "id": "FC-08",
+   "rule": "mobility",
+   "employee_id": 132,
+   "role": "manager",
+   "lang": "en",
+   "question": "How long do I need to stay in my current role before applying for an internal position?",
+   "derivation": "G7: not G1-G3 -> 18 months.",
+   "gold": "18 months",
+   "facts": [
+    [
+     "18",
+     "eighteen"
+    ]
+   ],
+   "source": "Intranet/careers/internal-mobility.html",
+   "facts_ok": true,
+   "cited": true,
+   "correct": true,
+   "answer": "You need to stay in your current role for 18 months before applying for an internal position [1]. This rule applies to grades G7 and above, which matches your current grade [1].",
+   "sources": [
+    "Intranet/careers/internal-mobility.html"
+   ],
+   "sql": "SELECT e.hire_date AS date_embauche,\n       EXTRACT(YEAR FROM AGE(DATE '2026-12-01', e.hire_date))::int AS anciennete_annees_revolues,\n       DATE '2026-12-01' AS date_du_jour,\n       e.contract_type AS type_contrat, e.fte AS temps_de_travail_fte, e.work_mode AS mode_de_travail_actuel,\n       p.title AS poste, p.job_family AS famille_metier, p.grade AS grade,\n       CASE WHEN p.grade >= 'G5' THEN 'cadre' ELSE 'non-cadre' END AS statut,\n       CASE WHEN p.is_manager = 1 THEN 'oui' ELSE 'non' END AS poste_de_manager,\n       d.name AS departement, s.name AS site, s.city AS ville, s.country AS pays\nFROM employees e\nJOIN job_positions p ON p.position_id = e.position_id\nJOIN departments d ON d.department_id = e.department_id\nJOIN sites s ON s.site_id = e.site_id\nWHERE e.employee_id = 132",
+   "message_id": "7c72f82fd65c4287bfe5250c9355b421"
+  },
+  {
+   "id": "FC-09",
+   "rule": "trial_period",
+   "employee_id": 18,
+   "role": "employee",
+   "lang": "fr",
+   "question": "Quelle est la durée de ma période d'essai ?",
+   "derivation": "CDI G4: row 'Agents de maîtrise / techniciens (G4) | 3 mois | 1 fois, 3 mois' -> 3 months, renewable once for 3 months.",
+   "gold": "3 mois",
+   "facts": [
+    [
+     "3 mois",
+     "trois mois"
+    ]
+   ],
+   "source": "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf",
+   "facts_ok": true,
+   "cited": true,
+   "correct": true,
+   "answer": "La durée de la période d'essai est de 2 mois pour les non-cadres (G1-G3) [1], 3 mois pour les agents de maîtrise / techniciens (G4) [1], et 4 mois pour les cadres (G5-G8) [1].",
+   "sources": [
+    "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf"
+   ],
+   "sql": null,
+   "message_id": "25cdf53b23504d86bc6a75b1cd8e039b"
+  },
+  {
+   "id": "FC-10",
+   "rule": "trial_period",
+   "employee_id": 98,
+   "role": "employee",
+   "lang": "en",
+   "question": "How long is my probation period?",
+   "derivation": "CDD: row 'CDD | 1 jour par semaine de contrat, max 1 mois' -> 1 day per week of contract, at most 1 month (hired 2026-02-23, so it is over).",
+   "gold": "1 day per week of contract, max 1 month",
+   "facts": [
+    [
+     "1 day per week",
+     "one day per week",
+     "1 day for each week",
+     "one day for each week",
+     "1 jour par semaine"
+    ],
+    [
+     "1 month",
+     "one month",
+     "1 mois"
+    ]
+   ],
+   "source": "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf",
+   "facts_ok": false,
+   "cited": true,
+   "correct": false,
+   "answer": "Your probation period depends on your job category: 2 months for non-cadres (G1-G3), 3 months for agents de maîtrise/technicians (G4), and 4 months for cadres (G5-G8) [2].",
+   "sources": [
+    "RH-Politiques/Guide_Onboarding_Nouveaux_Arrivants.pdf"
+   ],
+   "sql": null,
+   "message_id": "ea0dff2710ff4496a29369fc32b442fc"
+  }
+ ]
+}

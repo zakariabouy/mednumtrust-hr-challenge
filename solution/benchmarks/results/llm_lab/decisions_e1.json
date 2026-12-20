@@ -1,0 +1,165 @@
+{
+ "arms": {
+  "base1": "qwen2.5:7b",
+  "coder": "qwen2.5-coder:7b",
+  "llama": "llama3.1:8b",
+  "base2": "qwen2.5:7b (2nd run)"
+ },
+ "pipeline_failures": {
+  "base1": [
+   0,
+   0
+  ],
+  "coder": [
+   0,
+   0
+  ],
+  "llama": [
+   0,
+   0
+  ],
+  "base2": [
+   0,
+   0
+  ]
+ },
+ "second_reading_accepted": {
+  "items": [
+   "HO-09",
+   "HO-30"
+  ],
+  "rescued": {}
+ },
+ "accuracy": {
+  "base1": {
+   "heldout": "23/40",
+   "dev": "17/19",
+   "heldout_by_difficulty": {
+    "easy": "1/2",
+    "hard": "14/25",
+    "medium": "8/13"
+   },
+   "heldout_by_lang": {
+    "en": "5/9",
+    "fr": "18/31"
+   },
+   "valid_sql": [
+    0.925,
+    1.0
+   ],
+   "p50_ms": 5721.0,
+   "p95_ms": 8853,
+   "llm_calls_per_question": 1.35
+  },
+  "coder": {
+   "heldout": "28/40",
+   "dev": "16/19",
+   "heldout_by_difficulty": {
+    "easy": "2/2",
+    "hard": "17/25",
+    "medium": "9/13"
+   },
+   "heldout_by_lang": {
+    "en": "5/9",
+    "fr": "23/31"
+   },
+   "valid_sql": [
+    0.925,
+    1.0
+   ],
+   "p50_ms": 5378.5,
+   "p95_ms": 7976,
+   "llm_calls_per_question": 1.225
+  },
+  "llama": {
+   "heldout": "17/40",
+   "dev": "15/19",
+   "heldout_by_difficulty": {
+    "easy": "2/2",
+    "hard": "8/25",
+    "medium": "7/13"
+   },
+   "heldout_by_lang": {
+    "en": "5/9",
+    "fr": "12/31"
+   },
+   "valid_sql": [
+    0.8,
+    1.0
+   ],
+   "p50_ms": 6629.5,
+   "p95_ms": 10580,
+   "llm_calls_per_question": 1.275
+  },
+  "base2": {
+   "heldout": "23/40",
+   "dev": "17/19",
+   "heldout_by_difficulty": {
+    "easy": "1/2",
+    "hard": "14/25",
+    "medium": "8/13"
+   },
+   "heldout_by_lang": {
+    "en": "5/9",
+    "fr": "18/31"
+   },
+   "valid_sql": [
+    0.925,
+    1.0
+   ],
+   "p50_ms": 5710.5,
+   "p95_ms": 8850,
+   "llm_calls_per_question": 1.35
+  }
+ },
+ "room": {
+  "baseline_misses_heldout": 17,
+  "needed": 7,
+  "room": true
+ },
+ "noise_flips_base1_vs_base2": {
+  "heldout": 0,
+  "dev": 0
+ },
+ "tests": {
+  "coder": {
+   "n": 40,
+   "base": 23,
+   "cand": 28,
+   "b_base_only": 4,
+   "c_cand_only": 9,
+   "p": 0.266845703125,
+   "p_holm": 0.2919921875,
+   "lost_dev": [
+    "SQL-009"
+   ],
+   "guards": {
+    "no_dev_question_lost": false,
+    "valid_sql_100": false,
+    "p95_within_1s": true,
+    "no_pipeline_failures": true
+   },
+   "decision": "keep baseline: no significant gain"
+  },
+  "llama": {
+   "n": 40,
+   "base": 23,
+   "cand": 17,
+   "b_base_only": 9,
+   "c_cand_only": 3,
+   "p": 0.14599609375,
+   "p_holm": 0.2919921875,
+   "lost_dev": [
+    "SQL-009",
+    "OVR-001"
+   ],
+   "guards": {
+    "no_dev_question_lost": false,
+    "valid_sql_100": false,
+    "p95_within_1s": false,
+    "no_pipeline_failures": true
+   },
+   "decision": "keep baseline: no significant gain"
+  }
+ }
+}

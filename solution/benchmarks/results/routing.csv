@@ -1,0 +1,9 @@
+date,who,commit,stage,component,model,dataset,metric,value,n,notes
+2026-12-19T22:35:07,Adam Daoudi,fd50906-dirty,routing,after,qwen2.5:7b,gold,accuracy_gold,1.0,50,
+2026-12-19T22:35:13,Adam Daoudi,fd50906-dirty,routing,after,qwen2.5:7b,team_sql,accuracy_team_sql,0.9643,28,
+2026-12-19T22:35:20,Adam Daoudi,fd50906-dirty,routing,after,qwen2.5:7b,dev,accuracy_dev,1.0,30,
+2026-12-19T22:35:28,Adam Daoudi,fd50906-dirty,routing,after,qwen2.5:7b,english,accuracy_english,1.0,33,
+2026-12-19T22:35:48,Adam Daoudi,fd50906-dirty,routing,before,qwen2.5:7b,gold,accuracy_gold,1.0,50,
+2026-12-19T22:35:55,Adam Daoudi,fd50906-dirty,routing,before,qwen2.5:7b,team_sql,accuracy_team_sql,0.9643,28,
+2026-12-19T22:36:02,Adam Daoudi,fd50906-dirty,routing,before,qwen2.5:7b,dev,accuracy_dev,1.0,30,
+2026-12-19T22:36:09,Adam Daoudi,fd50906-dirty,routing,before,qwen2.5:7b,english,accuracy_english,0.8485,33,

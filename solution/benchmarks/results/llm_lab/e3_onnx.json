@@ -1,0 +1,378 @@
+{
+ "summary": {
+  "n": 70,
+  "torch_cpu_ms_p50": 1909.05,
+  "torch_cpu_ms_p95": 2865.0,
+  "torch_mrr": 0.9786,
+  "arms": {
+   "fp32": {
+    "top1_agreement": 1.0,
+    "max_abs_score_diff": 0.0,
+    "mrr": 0.9786,
+    "cpu_ms_p50": 2678.2,
+    "cpu_ms_p95": 3879.4,
+    "model_mb": 2168.4
+   },
+   "int8": {
+    "top1_agreement": 0.9857,
+    "max_abs_score_diff": 0.1255,
+    "mrr": 0.9857,
+    "cpu_ms_p50": 2381.1,
+    "cpu_ms_p95": 3430.4,
+    "model_mb": 544.6
+   }
+  }
+ },
+ "items": {
+  "R01": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R02": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R03": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R04": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R05": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R06": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R07": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R08": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R09": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R10": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R11": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R12": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R13": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R14": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R15": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R16": {
+   "torch_mrr": 0.5,
+   "fp32_mrr": 0.5,
+   "int8_mrr": 0.5
+  },
+  "R17": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R18": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R19": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R20": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R21": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R22": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R23": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R24": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R25": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R26": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R27": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R28": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R29": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R30": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R31": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R32": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R33": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R34": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R35": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R36": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R37": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R38": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R39": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R40": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R41": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R42": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R43": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R44": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R45": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R46": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R47": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R48": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R49": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "R50": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F01": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F02": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F03": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F04": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F05": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F06": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F07": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F08": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F09": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F10": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F11": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F12": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F13": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F14": {
+   "torch_mrr": 0.5,
+   "fp32_mrr": 0.5,
+   "int8_mrr": 1.0
+  },
+  "F15": {
+   "torch_mrr": 0.5,
+   "fp32_mrr": 0.5,
+   "int8_mrr": 0.5
+  },
+  "F16": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F17": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F18": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F19": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  },
+  "F20": {
+   "torch_mrr": 1.0,
+   "fp32_mrr": 1.0,
+   "int8_mrr": 1.0
+  }
+ }
+}
