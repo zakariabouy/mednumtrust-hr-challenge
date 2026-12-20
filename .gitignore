@@ -23,3 +23,20 @@ pgdata/
 chroma/
 qdrant_storage/
 !data/hris/mednumtrust_hr.db
+
+# Team additions
+*.pem
+*.key
+models/
+hf_cache/
+
+# Our benchmark results are kept: report numbers point to them
+!solution/benchmarks/results/
+!solution/benchmarks/results/**
+
+# Never commit results obtained with the stand-in model
+solution/benchmarks/results/*fake*
+
+# Report build
+docs/team.local.tex
+docs/build/

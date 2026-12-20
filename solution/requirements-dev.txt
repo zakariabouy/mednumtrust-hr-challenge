@@ -1,0 +1,7 @@
+# Dev-only extras on top of the root requirements.txt (subset of requirements-optional.txt).
+# Not needed by the API image. Install:  uv pip install -r solution/requirements-dev.txt
+# Versions verified on Python 3.12.14, macOS arm64, 2026-12-19.
+docling==2.159.1                 # layout-aware PDF/HTML parsing, tables (downloads its models on first use)
+langchain-text-splitters==1.2.0  # HTMLHeaderTextSplitter / RecursiveCharacterTextSplitter for the chunking benchmark
+ragas==0.4.4                     # RAG metrics (faithfulness, answer relevance...)
+jupyterlab==4.7.0                # notebooks for solution/benchmarks

@@ -1,0 +1,116 @@
+# MNT-RH Assistant — one-command start:   docker compose up --build      (from this folder)
+#   API      http://localhost:8000   (POST /chat, POST /feedback, GET /health)
+#   Postgres localhost:5433          (5433 on the host so it does not clash with infra/docker-compose.yml)
+# NVIDIA GPU for Ollama:  docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build
+# Native Ollama on the host (Mac):  set API_LLM_BASE_URL=http://host.docker.internal:11434/v1 in solution/.env
+#   and start with:  docker compose up --build db api
+name: mnt-rh
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: mednumtrust
+    ports: ["5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d mednumtrust"]
+      interval: 3s
+      retries: 20
+
+  ollama:
+    image: ollama/ollama:latest
+    volumes: ["ollama:/root/.ollama"]
+    ports: ["11435:11434"]
+    environment:
+      # Ollama's default context window is small and silently truncates long prompts (the schema is lost first).
+      OLLAMA_CONTEXT_LENGTH: ${OLLAMA_CONTEXT_LENGTH:-8192}
+      OLLAMA_KEEP_ALIVE: 60m          # keep the model in memory between questions
+      OLLAMA_MAX_LOADED_MODELS: 2     # the LLM and the embedding model stay loaded together
+      # The model runner keeps past prompts in host RAM (not VRAM) to reuse them, up to 8192 MiB by default. After a few
+      # hours of questions that cache reached 5.8 GiB and froze a 16 GB laptop. This is llama.cpp's own setting
+      # (--cache-ram), passed to the runner through its environment.
+      LLAMA_ARG_CACHE_RAM: ${OLLAMA_PROMPT_CACHE_MIB:-2048}
+    # Backstop if the cache setting is ignored by a future Ollama version: the container is restarted alone instead
+    # of the whole machine freezing. The model weights are in VRAM and do not count here.
+    mem_limit: ${OLLAMA_MEM_LIMIT:-6g}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 20
+
+  # Pulls the configured models once. They are cached in the "ollama" volume.
+  ollama-init:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama: {condition: service_healthy}
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull ${LLM_MODEL:-qwen2.5:7b} && ollama pull ${EMBEDDING_MODEL:-bge-m3}"]
+    restart: "no"
+
+  api:
+    build:
+      context: ..
+      dockerfile: solution/Dockerfile
+      args:
+        WITH_RERANKER: ${WITH_RERANKER:-0}
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_ADMIN_URL: postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/mednumtrust
+      DATABASE_URL: postgresql://chatbot_ro:${CHATBOT_RO_PASSWORD:-change_me}@db:5432/mednumtrust
+      DATABASE_AGG_URL: postgresql://chatbot_agg:${CHATBOT_AGG_PASSWORD:-change_me}@db:5432/mednumtrust
+      DATABASE_APP_URL: postgresql://chatbot_app:${CHATBOT_APP_PASSWORD:-change_me}@db:5432/mednumtrust
+      CHATBOT_RO_PASSWORD: ${CHATBOT_RO_PASSWORD:-change_me}
+      CHATBOT_AGG_PASSWORD: ${CHATBOT_AGG_PASSWORD:-change_me}
+      CHATBOT_APP_PASSWORD: ${CHATBOT_APP_PASSWORD:-change_me}
+      # API_* names on purpose: host-env.ps1 / host-env.sh set LLM_BASE_URL to localhost for scripts run on the host,
+      # and compose would pass that into the container, where localhost is the container itself.
+      LLM_BASE_URL: ${API_LLM_BASE_URL:-http://ollama:11434/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-ollama}
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:7b}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-bge-m3}
+      RERANKER_MODEL: ${RERANKER_MODEL:-BAAI/bge-reranker-v2-m3}
+      RERANKER_ENABLED: ${RERANKER_ENABLED:-auto}
+      EMBEDDING_BASE_URL: ${API_EMBEDDING_BASE_URL:-${API_LLM_BASE_URL:-http://ollama:11434/v1}}
+      INJECTION_MODEL: ${INJECTION_MODEL:-meta-llama/Llama-Prompt-Guard-2-86M}
+      GUARD_LLM_ENABLED: ${GUARD_LLM_ENABLED:-1}
+      # Demo login (api/auth.py): accounts created only when DEMO_PASSWORD is set; AUTH_REQUIRED=1 refuses requests
+      # without a login token (the jury's harness sends `user` in the body, so leave it at 0 for the harness).
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+      AUTH_SECRET: ${AUTH_SECRET:-}
+      AUTH_REQUIRED: ${AUTH_REQUIRED:-0}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["8000:8000"]
+    # Healthy = the server answers AND the models are loaded (warm-up finished). `docker compose up -d --wait`
+    # returns only then; requests sent before that can be dropped by the host's port forwarding.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,sys,urllib.request as u; sys.exit(0 if json.load(u.urlopen('http://127.0.0.1:8000/health', timeout=8)).get('ready') else 1)"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 60s
+
+  dashboard:                       # monitoring dashboard (brief 3.7): http://localhost:8501
+    build:
+      context: ..
+      dockerfile: solution/Dockerfile
+    depends_on:
+      api: {condition: service_started}
+    environment:
+      DATABASE_ADMIN_URL: postgresql://postgres:${POSTGRES_PASSWORD:-postgres}@db:5432/mednumtrust
+      DATABASE_APP_URL: postgresql://chatbot_app:${CHATBOT_APP_PASSWORD:-change_me}@db:5432/mednumtrust
+      # the "Attaque en direct" page sends fixed hostile queries under the asker's read-only role, like the assistant does
+      DATABASE_URL: postgresql://chatbot_ro:${CHATBOT_RO_PASSWORD:-change_me}@db:5432/mednumtrust
+      COST_PER_1M_TOKENS: ${COST_PER_1M_TOKENS:-0}
+    # loads the committed evaluation history once the API's bootstrap has filled the database (retries up to 5 min),
+    # then serves the dashboard
+    command: ["sh", "-c", "for i in $$(seq 30); do python -m monitoring.evals --seed && break; sleep 10; done; exec streamlit run monitoring/dashboard.py --server.port 8501 --server.address 0.0.0.0 --server.headless true"]
+    ports: ["8501:8501"]
+
+volumes:
+  pgdata:
+  ollama:

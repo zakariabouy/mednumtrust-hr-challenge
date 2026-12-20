@@ -1,0 +1,14 @@
+# Runtime dependencies of the solution image. Add a line (with a version) when you add an import.
+fastapi==0.115.*
+uvicorn[standard]==0.34.*
+pydantic==2.*
+psycopg[binary]==3.2.*
+pgvector==0.3.*
+sqlglot==30.*
+httpx==0.28.*
+rapidfuzz==3.*
+numpy==2.*
+# monitoring dashboard
+streamlit==1.68.*
+plotly==7.*
+pandas==3.*

@@ -1,0 +1,15 @@
+# Look of the dashboard (monitoring/theme.py adds the style sheet). No remote font is loaded: the jury machine may be offline.
+[theme]
+base = "dark"
+primaryColor = "#6B38FB"
+backgroundColor = "#06040D"
+secondaryBackgroundColor = "#120D24"
+textColor = "#FFFFFF"
+# chart series, in order: readable on a projector against the dark background
+chartCategoricalColors = ["#B79CFF", "#6B38FB", "#1FB889", "#FFC457", "#FF4D5E", "#4CC9F0", "#EAE4FF", "#8A80B0"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
