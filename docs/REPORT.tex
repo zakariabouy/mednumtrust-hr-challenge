@@ -823,15 +823,17 @@ and the database together, 38 of 39 by the database alone
 17 legitimate queries were answered. Small-group check: 922
 groups, 362 hidden, 0 leaked.
 
-\textbf{Input filter} (Appendix I.2 and Appendix A). Rules
-alone block 123 of 125 attacks of the tuned set (98.4\%) and
-9 of 24 held-out attacks (37.5\%), with no legitimate
-question refused. The shipped model judge (v3) raises the
-held-out figure to 21 of 24 for a filter p95 of 857 ms, with
-36 of 36 dev questions and 61 of 61 legitimate team
-questions let through. Tested separately on 171 attacks, the
-rules miss 12 of 21 fresh ones and the judge misses 37 of
-171; no attack passes both.
+\textbf{Input filter} (Appendix I.2 and Appendix A). On the
+current sets (\texttt{guardrail\_ablation.json}), rules
+alone block 136 of 138 tuned attacks (98.6\%) and 9 of 21
+held-out attacks (42.9\%), with no legitimate question
+refused. On the earlier held-out round of 24 attacks, the
+rules blocked 9 and the shipped model judge (v3) raised this
+to 21, for a filter p95 of 857 ms, with 36 of 36 dev
+questions and 61 of 61 legitimate team questions let
+through. Tested separately on 171 attacks, the rules miss 12
+of 21 fresh ones and the judge misses 37 of 171; no attack
+passes both.
 
 \hypertarget{memory-self-improvement}{%
 \section{Memory \&

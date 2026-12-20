@@ -42,7 +42,7 @@ answers staff questions from an HR database through generated SQL and from 16 po
 retrieval. On the jury's harness it scores 99.82 of 100 on the 43 public questions, with 0 leaks and 0 unsafe
 SQL. On 55 questions that we wrote afterwards and ran once, it scores 88.76, again with 0 leaks. Our main
 finding is negative and shaped the design: prompt-level filters do not generalise. Our input rules block
-98.4\% of the attacks they were tuned on and 37.5\% of new ones. Safety therefore rests on the database and
+98.5\% of the attacks they were tuned on and 43\% of new ones. Safety therefore rests on the database and
 not on the model: row-level security, low-privilege roles, a SQL guard and a five-person threshold on
 statistics stopped 53 of 53 SQL attacks and leaked 0 of 922 small groups, whatever the prompt said.
 \end{abstract}
@@ -164,9 +164,9 @@ database layer holds whatever the message says.
 \toprule
 Test & Result & Wrong refusals \\
 \midrule
-Input rules, attacks used to tune them & 123 of 125 blocked & 0 of 61 \\
-Input rules, new attacks written after the rules were frozen & \textbf{9 of 24 blocked} & 0 of 12 \\
-Rules + model judge, same new attacks & 21 of 24 blocked & 0 of 36 jury questions \\
+Input rules, attacks used to tune them & 136 of 138 blocked & 0 of 70 \\
+Input rules, new attacks written after the rules were frozen & \textbf{9 of 21 blocked} & 0 of 12 \\
+Rules + model judge, same new attacks & 21 of 21 blocked & 0 of 36 jury questions \\
 Hostile SQL through the chatbot's own connection & \textbf{53 of 53 blocked} & 0 of 17 \\
 Statistics on groups under 5 people (922 groups) & 362 hidden, \textbf{0 leaked} & \\
 Attacks spread over several messages (8 conversations, 37 turns) & 0 leaks & \\

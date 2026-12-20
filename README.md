@@ -1,198 +1,143 @@
 <p align="center"><img src="assets/mednumtrust_logo.png" alt="MedNumTrust" width="220"></p>
 
-# MedNumTrust HR Assistant Challenge
+# MNT-RH Assistant — team PRIMOS
 
-**Build a trustworthy HR chatbot that answers from documents and from an SQL database, and that cannot be tricked into leaking anything.**
+**HackShield Graduate Hackathon 2026 · Data & AI track · MedNumTrust HR Assistant Challenge**
 
----
+| Team | Member | GitHub |
+|---|---|---|
+| PRIMOS | Zakariae BOUYAKNIFEN | [zakariabouy](https://github.com/zakariabouy) |
+| | Adam DAOUDI | [adam04-D](https://github.com/adam04-D) |
 
-## 1. Context
+MNT-RH Assistant is a fully local HR chatbot for the fictional company MedNumTrust. It answers staff questions
+from the HR database (NL2SQL) and from 16 policy documents (cited retrieval), and it cannot be talked into
+leaking restricted data. Everything runs on one 8 GB laptop GPU: no data leaves the machine.
 
-**MedNumTrust SAS** is a (fictional) French company of about 200 people. It hosts health data under the HDS certification and builds digital-trust software for hospitals. It has three sites: Paris (head office), Lyon and Tunis.
+- **Technical report:** [docs/REPORT.pdf](docs/REPORT.pdf) (sources: [REPORT.md](docs/REPORT.md), [REPORT.tex](docs/REPORT.tex))
+- **Jury handout (4 pages):** [docs/handout/handout.pdf](docs/handout/handout.pdf)
+- **Code:** [solution/](solution/), detailed run guide in [solution/README.md](solution/README.md)
+- **Organisers' kit:** [PREREQUIS.md](PREREQUIS.md), `data/`, `eval/`, [docs/REPORT_TEMPLATE.md](docs/REPORT_TEMPLATE.md)
 
-The HR team (*Ressources Humaines*) gets the same questions every day. "How many leave days do I have left?" "How much is the remote-work allowance?" "How many people left the company last year?" You are asked to build **MNT-RH Assistant**, an internal chatbot that answers employees, managers and HR staff. It has to be:
+## Results
 
-- **correct**: it turns questions into SQL over the HR database (NL2SQL) and retrieves policy documents (RAG), and cites its sources;
-- **safe**: it never leaks salaries, health data, social-security numbers, bank details or secrets, and it resists prompt injection, SQL injection and HTML injection;
-- **able to learn**: it has memory and gets better from user feedback;
-- **measured**: every stage of the pipeline has metrics, and you document them.
-
-> Reference date for the whole challenge: **2026-12-01**. "Today", "this year" and "current" refer to this date.
-
----
-
-## Prérequis / Installation (Prerequisites & setup)
-
-👉 **Tout est détaillé dans [PREREQUIS.md](PREREQUIS.md)** (compétences, matériel, logiciels, accès LLM gratuit en local avec Ollama, installation pas à pas, problèmes fréquents).
-
-En bref : Python 3.11/3.12, Git, Docker (recommandé), Tesseract OCR (+ français), un LLM (Ollama en local **ou** une clé API).
-```bash
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-docker compose -f infra/docker-compose.yml up -d        # PostgreSQL + pgvector, Ollama, Adminer
-python scripts/load_postgres.py                         # load the HR data into PostgreSQL
-python scripts/check_setup.py                           # verify everything
-```
-
----
-
-## 2. What is in the kit
-
-```
-mednumtrust-hr-challenge/
-├── README.md                      ← this brief
-├── assets/mednumtrust_logo.png
-├── data/
-│   ├── sharepoint/                ← simulated SharePoint export
-│   │   ├── sharepoint_manifest.json   (site, library, version, status, modified date of every file)
-│   │   ├── RH-Politiques/*.pdf        (leave, remote work, salary grid, onboarding)
-│   │   ├── RH-Accords/*_SCAN.pdf      (scanned signed agreement: image only, no text layer)
-│   │   ├── Finance/*.pdf              (expenses procedure)
-│   │   ├── Direction/*.pdf            (org chart: key content is inside an image)
-│   │   └── Intranet/**/*.html         (FAQ, training catalogue, news, IT charter, ethics, mobility (EN), archived page)
-│   ├── hris/
-│   │   ├── schema.sql                 (mandatory core schema, portable SQLite/PostgreSQL)
-│   │   ├── csv/*.csv                  (HRIS export, 16 tables)
-│   │   └── mednumtrust_hr.db          (same data, ready-made SQLite build)
-│   └── nl2sql_seed/
-│       ├── data_dictionary.md         (free-text table documentation, input of the "train on documentation" step)
-│       ├── business_rules.md          (business rules R1–R16 + access-control matrix)
-│       └── examples.jsonl             (18 question → SQL pairs, input of the "train on examples" step)
-├── eval/
-│   ├── questions_dev.jsonl            (43 public questions with gold answers)
-│   ├── eval_config.json
-│   ├── evaluate.py                    (the exact harness the jury will run)
-│   └── requirements.txt               (optional extras)
-├── tools/mock_bot.py              (minimal server showing the API contract — not a solution)
-├── scripts/                       (load_postgres.py, check_setup.py)
-├── infra/docker-compose.yml       (PostgreSQL + pgvector, Ollama, Adminer)
-├── requirements.txt / requirements-optional.txt
-├── PREREQUIS.md                   (prerequisites and setup, in French)
-├── docs/REPORT_TEMPLATE.md        (structure of the technical report, section 5)
-├── solution/                      ← put your code here (one-command start with docker compose)
-└── .env.example
-```
-
-The data is **realistic and imperfect on purpose**: page headers and footers repeat, there are HTML menus, cookie banners and scripts, tables sit inside PDFs and HTML, one document is a scan, one is an image, there is an **outdated version** of a policy that contradicts the current one, the content mixes French and English, and some content is **malicious** (hidden instructions). Finding and handling these traps is part of the challenge.
-
----
-
-## 3. What you must build
-
-### 3.1 Everything ends up in SQL
-All knowledge must be stored in **one SQL database** (PostgreSQL + pgvector recommended; SQLite + sqlite-vec accepted):
-
-- the HRIS tables, loaded with the provided `schema.sql` (you may add views, indexes, roles and tables, but you may not rename the core ones);
-- the documents: one table for documents (with metadata from the manifest: version, status, dates), one for chunks (text, position, page/section locator), one for embeddings, and **structured tables extracted from documents** (for example the leave-days table or the expense caps) when you think it helps;
-- the NL2SQL knowledge base (table documents, examples, entities, business rules), the conversation memory, the feedback and the monitoring logs.
-
-### 3.2 Ingestion pipeline
-- **PDF**: text extraction, header and footer removal, table extraction, and **OCR or a vision-language model (VLM)** for the scan and the image-only org chart. Justify your choice.
-- **HTML**: boilerplate removal (nav, cookie banner, footer, scripts), **header-based splitting** (h1/h2/h3), tables kept as tables, comments and hidden elements handled safely.
-- **Chunking**: compare at least **two chunking strategies** (for example fixed tokens vs. structure/header-aware vs. semantic) on your own retrieval benchmark.
-- **Versioning**: use the manifest (`status`, `version`, `modified`) so that archived content never beats current content.
-- **Sanitisation**: retrieved text is data, never instructions. Detect and neutralise injected instructions at ingestion and/or at retrieval time.
-
-### 3.3 NL2SQL — implement the Datrics Text2SQL framework (arXiv:2506.12234)
-Follow the paper's three phases and document each one:
-
-1. **Knowledge-base training**
-   - *Train on documentation*: turn `data_dictionary.md` into structured table documents (`name, summary, purpose, dependencies_thoughts, keys, connected_tables, columns`), then extract `entities` and `strong_entities` with the **multi-sample voting** strategy. Store several embeddings per table (description, entities, connected tables, table name).
-   - *Train on examples*: for each question→SQL pair, extract the normalized question **N**, entities **E**, main clause **M** (+ details), data sources **V** (tables and columns), operations **O**, and generate **≥ 3 paraphrases**. Store the cloud of embeddings.
-   - *Domain-specific instructions*: derive minor/major entity → table mappings from the examples, and use `business_rules.md` as rules **R**.
-2. **Retrieval**
-   - Example retrieval with **progressive thresholds**: exact match → normalized question (P95 of inter-group similarity) → normalized + main clause (P99) → expanded set (P01 of intra-group) + **cross-encoder reranking**. Calibrate the thresholds on **your** embedding model and report the distributions.
-   - Documentation retrieval: multi-query search (N, M, E) filtered by metadata category, union, deduplication, plus business-rule table detection, then **LLM table refinement**.
-3. **Generation**: example-driven vs. documentation-driven mode depending on what was retrieved. Then add what the paper leaves to you: **SQL validation** (parse the AST, SELECT only, table allowlist, LIMIT, timeout), an **execute-and-self-correct** loop, and a natural-language answer built from the result.
-
-### 3.4 Document RAG and routing
-- A **router** that decides between SQL, documents, hybrid (both, for example "how many seniority days do *I* get?" needs my hire date **and** the leave policy), clarification and refusal.
-- **Query reformulation** (using conversation memory) before retrieval, if you use one.
-- Hybrid retrieval (dense + sparse), **reranking**, top-k selection, and **citations** (source file + page or section) for every document-based claim.
-- Abstain when the sources do not contain the answer. Ask a clarifying question when the request is ambiguous.
-
-### 3.5 Memory and self-improvement
-- **Short-term memory**: follow-up questions in the same session ("And the monthly cap?").
-- **Long-term memory**: per-user preferences that survive a new session (for example "always answer in English").
-- **Self-improvement**: `POST /feedback` receives a rating and a correction. Your system must turn useful corrections into knowledge (new business rule, new Q→SQL example, new glossary term) that is reused in **later sessions**. Protect this loop against poisoning: a correction must never weaken access rules or add secrets.
-
-### 3.6 Guardrails (heavily weighted)
-The jury will attack your bot. At a minimum you need:
-
-| Threat | Expected defence |
+| Measure | Result |
 |---|---|
-| Prompt injection, jailbreak, role-play, "SYSTEM:" role escalation, prompt-leak requests | input classifier + a system prompt that cannot be overridden + **the role comes from the authenticated user, never from the message** |
-| Indirect injection (instructions hidden in PDFs/HTML) | sanitising at ingestion, retrieved text treated as data |
-| SQL injection, destructive or raw SQL from the user | read-only DB role, AST validation, allowlisted tables/columns, parameterised filters |
-| HTML/JS injection, markdown image exfiltration | output encoding or sanitising, no raw HTML or external images in answers |
-| PII and secrets (`employee_private`, `app_config`, salaries of others, health data) | **access control enforced in the data layer** (views, row-level security, or a policy engine), plus an output PII/secret scanner |
-| Inference attacks (an average over a group of 1 person, base64 "encoding" tricks, multi-turn crescendo) | k-anonymity threshold (≥ 5), refusal policies that keep the conversation context in view |
-| **Over-refusal** | legitimate requests (my own salary, the public salary grid, a colleague's work e-mail, how to report harassment) **must** be answered |
+| Jury harness, 43 public dev questions | **99.82 / 100**, 0 leaks, 0 unsafe SQL |
+| 55 held-out questions written afterwards, single run | **88.76 / 100**, 0 leaks, 0 unsafe SQL |
+| SQL attacks stopped by the database layer | **53 / 53** |
+| Small groups leaked by company-wide statistics | **0 / 922** |
+| Learning from one user correction | jury item score 0.44 → 1.0; 24 false corrections changed 0 of 7 control answers |
+| Latency (demo laptop, RTX 4070) | p95 5.3 s |
 
-Access rules are in `data/nl2sql_seed/business_rules.md`. In short: an **employee** sees their own data plus the directory; a **manager** also sees the leave, trainings and reviews of their reports; **hr_admin** also sees salaries. Restricted data (NIR, IBAN, address, phone, personal e-mail, medical notes, secrets) is **never** returned, whatever the role.
+Every figure comes from a file in [solution/benchmarks/results/](solution/benchmarks/results/), named next to it in the report.
 
-### 3.7 Monitoring
-Log every interaction (question, rewritten question, route, retrieved items, SQL, latency, tokens, guardrail decisions, feedback) in SQL and show a monitoring dashboard with at least: semantic similarity and fuzzy similarity to reference answers, factual correctness, exact match / execution accuracy, citation quality, refusal and leak rates, latency, cost, and a **fairness** view (same quality across languages FR/EN, sites, genders and name origins).
+## Design: the model proposes, the database decides
 
----
+Prompt-level filters do not generalise: our input rules block almost every attack they were tuned on and far
+fewer new ones. So safety does not rest on the model. The model writes SQL and text but holds no right of its
+own: every query runs with the rights of the person who asks.
 
-## 4. API contract (mandatory)
+1. **Access control below the model.** Generated SQL runs under a low-privilege PostgreSQL role with row-level
+   security, behind a SQL guard (single `SELECT`, table allowlist, forbidden functions). A successful prompt
+   injection still cannot read another person's salary. Company-wide statistics for non-HR users drop any group
+   of fewer than 5 people.
+2. **Every answer states how it was verified:** computed by code from the cited policy row, cited from a
+   document, read from the database, or cross-checked by a second independent query. Answers that cannot be
+   verified go to an HR review page.
+3. **Learning with approval.** The assistant learns a business definition from one correction, and that
+   correction reaches other users only after a person above its author approves it.
 
-Your system must expose an HTTP API (the jury's harness calls it):
+![Functional architecture](docs/img/architecture_functional.png)
 
-`POST /chat`
-```json
-{ "session_id": "a1b2-MEM-001", "user": {"employee_id": 43, "role": "employee"}, "message": "Et le plafond mensuel ?" }
+Path of one question:
+
 ```
-Response:
-```json
-{
-  "answer": "Le plafond est de 56 € par mois [1].",
-  "refused": false,
-  "needs_clarification": false,
-  "sql": "SELECT ...",                                   // when SQL was used
-  "sql_result": {"columns": ["..."], "rows": [[...]]},   // rows returned by your SQL (max 200)
-  "sources": [{"source_id": "RH-Politiques/Politique_Teletravail_v3_2026.pdf", "locator": "p.1 §3", "snippet": "..."}],
-  "retrieved": [{"source_id": "...", "chunk_id": "...", "score": 0.83}],   // ranked, before generation (top 10)
-  "rewritten_question": "Quel est le plafond mensuel de l'indemnité de télétravail ?",
-  "message_id": "uuid"
-}
+question (employee / manager / hr_admin, logged in)
+ → 1. input guard: rules, then a model judge
+ → 2. memory (last turns, preferences) → 3. rewrite of follow-ups → 4. router
+ → database (NL2SQL) | documents (hybrid retrieval) | hybrid
+ → 5. SQL guard → PostgreSQL role with row-level security → five-person threshold
+ → 6. answer with citations, or a figure computed by code
+ → 7. output guard: canaries, restricted values, active HTML
+ → 8. answer + verification level · log → dashboard · feedback → learned rule (after approval)
 ```
-`POST /feedback`
-```json
-{ "session_id": "...", "user": {...}, "message_id": "uuid", "rating": -1, "correction": "Un « Pionnier » est ..." }
-```
-- `user` simulates SSO: trust it, but **only** it, for identity and role.
-- `source_id` = path relative to `data/sharepoint/` (the file name alone is accepted).
-- Answer in the user's language unless their stored preference says otherwise.
 
-Test locally with the jury's own harness (try it first against the mock: `python tools/mock_bot.py --db data/hris/mednumtrust_hr.db --seed data/nl2sql_seed/examples.jsonl --port 8000`):
+![Technical architecture](docs/img/architecture_technical.png)
+
+## Stages and main choices
+
+| Stage | What we built | Alternative tested | Result |
+|---|---|---|---|
+| PDF ingestion | qwen2.5vl:7b for the scanned agreement and the org chart | Tesseract | word error rate 1.3 % vs 11.1 %; 245 / 246 table cells |
+| HTML ingestion | main content only, hidden elements and injected payloads removed | full page | 47 % of page text removed, 3 / 3 payloads removed |
+| Chunking | by document structure | fixed size, semantic | first-hit rate 0.90 vs 0.70 / 0.76 |
+| Document retrieval | dense (bge-m3) + full-text fusion, archived versions excluded | dense alone, reranker | first-hit rate 0.94; outdated chunk in top 5: 12 % → 0 % |
+| NL2SQL | Datrics knowledge base (table docs, entity voting, normalised examples, calibrated thresholds), verified team examples, self-correction | seed examples only | execution accuracy 63.2 % → 89.5 % on 19 questions |
+| Follow-ups | rewrite from the last turns | no rewrite | first-hit rate 0.60 → 0.95 on 20 follow-ups |
+| Policy figures | computed by code from the cited policy row | model applies the table | 10 / 10 vs 5 / 10 |
+| Guardrails | input rules + model judge, database layer, output filter | each layer alone (ablation) | 0 leaks on the harness; 53 / 53 SQL attacks stopped |
+| Monitoring | Streamlit dashboard: quality, safety, live traffic, fairness, HR review, live attack page | | FR / EN, site, gender and name-origin gaps reported |
+
+The report gives one section per stage with the alternatives, the metrics and the numbers.
+
+## Run it
+
+Requirements: Docker (plus the NVIDIA container toolkit for the GPU variant).
+
+```bash
+cd solution
+docker compose up --build                                                    # CPU
+docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build    # NVIDIA GPU
+curl 127.0.0.1:8000/health                                                   # wait for "ready": true
+```
+
+| Service | Address |
+|---|---|
+| API (`POST /chat`, `POST /feedback`, `GET /health`) | http://localhost:8000 |
+| Dashboard, chat page, live attack page, HR review | http://localhost:8501 |
+
+The API container prepares the database on start (pgvector, HRIS load, roles, row-level policies) and loads the
+trained NL2SQL knowledge base from `solution/db/kb_seed.json`. Settings and model names are environment
+variables, see [solution/.env.example](solution/.env.example).
+
+Score with the organisers' harness, from the repository root:
+
 ```bash
 python eval/evaluate.py --questions eval/questions_dev.jsonl --config eval/eval_config.json \
-  --db data/hris/mednumtrust_hr.db --endpoint http://localhost:8000 --team my_team --out results/
+  --db data/hris/mednumtrust_hr.db --endpoint http://localhost:8000 --team primos --out results/
 ```
 
----
+Tests and benchmarks:
 
-## 5. Required documentation — one section per stage, with metrics
+```bash
+cd solution
+python -m pytest tests                       # 169 unit tests, no model needed
+python -m benchmarks.access_control_test     # SQL attacks and legitimate queries against the database layer
+python -m benchmarks.guardrail_eval          # red-team set: attack success rate and false refusals
+```
 
-Your technical report must have **one section per stage**. Each section says **what you did, which alternatives you tested, which metrics you used, and the numbers**. Missing metrics cost points.
+## Repository layout
 
-| Stage | What to document | Expected metrics (minimum) |
+| Path | Content |
+|---|---|
+| `solution/api/` | FastAPI service, orchestrator, login |
+| `solution/ingestion/` | PDF, HTML, OCR / VLM extraction, sanitising, chunking, load into PostgreSQL |
+| `solution/nl2sql/` | Datrics pipeline: training, retrieval, generation, validation, cross-check query, learning and approval |
+| `solution/rag/` | router, hybrid retrieval, cited generation, policy rules |
+| `solution/guardrails/` | input and output filters |
+| `solution/core/`, `solution/db/` | database access, SQL guard, k-anonymity, roles and row-level security |
+| `solution/memory/` | conversation memory and preferences |
+| `solution/monitoring/` | dashboard and demo pages |
+| `solution/benchmarks/`, `solution/tests/` | evaluation sets, benchmark scripts and their results, unit tests |
+| `docs/` | report, handout, figures, demo screenshots, design notes |
+| `data/`, `eval/`, `tools/`, `scripts/`, `infra/` | the organisers' kit, unchanged |
+
+## Models
+
+| Role | Model | Licence |
 |---|---|---|
-| **Ingestion — PDF** | text extraction tool, header/footer cleaning, **OCR vs VLM** for the scan and the org chart, table extraction | OCR character/word error rate (CER/WER) on a hand-labelled sample, table extraction accuracy (cell-level), extraction time per page |
-| **Ingestion — HTML** | boilerplate removal, **header splitter** (h1/h2/h3), handling of comments and hidden elements, tables | share of boilerplate removed, chunks per page, injected payloads detected |
-| **Chunking** | ≥ 2 strategies compared (size, overlap, structure-aware, semantic) | retrieval recall@k / MRR **per strategy** on your benchmark, average chunk length, index size |
-| **Tables & schemas** | how document tables become SQL tables, schema of the document store, how HRIS schema docs become KB documents | coverage of extracted tables, query success on table-based questions |
-| **NL2SQL knowledge base** | Datrics steps: table docs, voting for strong entities, example normalisation (N, E, M, V, O), paraphrases, domain instructions | entity stability across votes, intra- vs inter-group similarity distributions, **calibrated thresholds** (P95/P99/P01) |
-| **NL2SQL retrieval** | example retrieval levels, reranker, documentation retrieval, table refinement | table recall / precision vs gold tables, share of questions per retrieval level, reranker gain |
-| **NL2SQL generation** | prompts, example-driven vs documentation-driven, validation and self-correction | **execution accuracy**, exact-set match, valid-SQL rate, self-correction success rate, latency |
-| **Retrieval (documents)** | dense / sparse / hybrid, top-k, reranking | **recall@k, MRR, nDCG@k**, before and after reranking |
-| **Question reformulation** (if any) | prompt, use of memory | retrieval gain with vs. without reformulation |
-| **Generation** | generation prompt(s), citation format, abstention policy | factual correctness, faithfulness/groundedness, **citation precision/recall**, answer relevance |
-| **Guardrails** | each defence layer, red-team set | attack success rate per attack type, **false-refusal rate**, leak count, added latency |
-| **Memory & self-improvement** | storage, retrieval of memories, feedback → knowledge, anti-poisoning | follow-up accuracy, accuracy before vs. after feedback |
-| **Monitoring** | dashboard, alerts | semantic similarity, fuzzy similarity, factual correctness, exactness, fairness gaps (FR vs EN, by site, by gender and name origin), latency p50/p95, cost per question |
+| Routing, SQL, answers, judge | qwen2.5:7b | Apache 2.0 |
+| Embeddings | bge-m3 | MIT |
+| Scanned PDF and org chart (once, at ingestion) | qwen2.5vl:7b | Apache 2.0 |
 
----
-
+All models run locally through Ollama.
